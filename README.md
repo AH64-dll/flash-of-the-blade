@@ -177,6 +177,7 @@ python scripts/pw_full.py                  # real-time bot playthrough of the fu
   - layout fits 1024×768, 1280×720 and 1920×1080 with crisp backing-store scaling and no overflow.
 - Section tour screenshots across all 14 chapters (`analysis/shots/tour/`) and flow screenshots (`analysis/shots/flow/`) reviewed visually during development.
 - **Real-time full-song bot run** (`docs/verification/pw_full_run.log`): a bot using only the game's public input queue (`Game.queuePress` with timestamps from the audio clock) played the whole track in real time — from 0:00 to victory at `t = 245.63 s` in 246.6 s wall-clock — finishing with **226/226 Perfect, 0 Good, 0 Miss, 26/26 ripostes, 407/409 ember rings, 252 max combo, 4/4 HP, 156,836 points, 100.0% accuracy, Rank S "Flawless Legend · Unbroken"** and zero console errors. This confirms every required input in the beatmap is reachable on the real audio timeline, the whole 4:05 stage completes, and the results flow works end-to-end.
+- **Live GitHub Pages check** (`scripts/pw_live.py` against <https://ah64-dll.github.io/flash-of-the-blade/>): HTTP 200; title ready with the song (245.573 s), 42 SFX, local fonts, 172 entities and 409 rings loaded; Start unlocks audio and gameplay runs; seeking into chapter VII shows the blood-moon rampart scene with the remote assets; **0 failed requests, 0 console messages**.
 
 ---
 
