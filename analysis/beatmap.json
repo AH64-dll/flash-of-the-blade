@@ -1,0 +1,4693 @@
+{
+ "version": 1,
+ "song": {
+  "title": "Flash of the Blade (2015 Remaster)",
+  "artist": "Iron Maiden",
+  "album": "Powerslave",
+  "duration": 245.5733,
+  "audio": "audio/flash-of-the-blade.mp3",
+  "sourceUrl": "https://www.youtube.com/watch?v=Qx0s8OqgBIw"
+ },
+ "timing": {
+  "perfect": 0.095,
+  "good": 0.175,
+  "iframes": 1.1,
+  "speed": 400,
+  "hitX": 300,
+  "groundY": 596,
+  "jumpAir": 0.68,
+  "jumpHeight": 150,
+  "slideDur": 0.52,
+  "ringTol": 46,
+  "standCore": 62,
+  "slideCore": 26,
+  "hitstop": 0.035,
+  "telegraph": 1.75
+ },
+ "score": {
+  "perfect": 300,
+  "good": 150,
+  "obstaclePerfect": 300,
+  "obstacleGood": 150,
+  "ripostePerfect": 250,
+  "riposteGood": 125,
+  "rivalPerfect": 350,
+  "rivalGood": 180,
+  "finalPerfect": 1000,
+  "finalGood": 500,
+  "ring": 25
+ },
+ "rank": {
+  "S": {
+   "minAccuracy": 90,
+   "maxMisses": 4,
+   "minHp": 2,
+   "title": "Flawless Legend"
+  },
+  "A": {
+   "minAccuracy": 80,
+   "maxMisses": 12,
+   "minHp": 1,
+   "title": "Blade Master"
+  },
+  "B": {
+   "minAccuracy": 66,
+   "maxMisses": 999,
+   "minHp": 1,
+   "title": "Ember Duelist"
+  },
+  "C": {
+   "minAccuracy": 0,
+   "maxMisses": 999,
+   "minHp": 1,
+   "title": "Survivor of the Storm"
+  }
+ },
+ "sections": [
+  {
+   "id": "prologue",
+   "title": "I · The Wooden Sword",
+   "short": "The Wooden Sword",
+   "start": 0.0,
+   "end": 17.37,
+   "startBeatIndex": 0,
+   "endBeatIndex": 32,
+   "narrative": "A boy chases dragons in the dawn meadow with a wooden blade. Clean guitar, then the first drums.",
+   "palette": "dawn",
+   "contour": "rising"
+  },
+  {
+   "id": "gathering",
+   "title": "II · The Gathering Storm",
+   "short": "The Gathering Storm",
+   "start": 17.37,
+   "end": 34.46,
+   "startBeatIndex": 32,
+   "endBeatIndex": 63,
+   "narrative": "The main riff marches in. Distant banners gather beyond the meadow wall.",
+   "palette": "dawnstorm",
+   "contour": "rising"
+  },
+  {
+   "id": "verse1",
+   "title": "III · House of Smoke",
+   "short": "House of Smoke",
+   "start": 34.46,
+   "end": 51.55,
+   "startBeatIndex": 63,
+   "endBeatIndex": 95,
+   "narrative": "Verse I — a home in smoking ruins, a vow written in embers.",
+   "palette": "burning",
+   "contour": "falling"
+  },
+  {
+   "id": "chorus1",
+   "title": "IV · Flash of the Blade",
+   "short": "Flash of the Blade",
+   "start": 51.55,
+   "end": 69.82,
+   "startBeatIndex": 95,
+   "endBeatIndex": 128,
+   "narrative": "Chorus I — steel answers steel. The swordsman is forged.",
+   "palette": "crimson",
+   "contour": "rising"
+  },
+  {
+   "id": "training",
+   "title": "V · The Fencing Master’s Call",
+   "short": "Fencing Master’s Call",
+   "start": 69.82,
+   "end": 86.39,
+   "startBeatIndex": 128,
+   "endBeatIndex": 159,
+   "narrative": "Cut, thrust and parry to the master’s cadence in the old salle d’armes.",
+   "palette": "amber",
+   "contour": "wave"
+  },
+  {
+   "id": "verse2",
+   "title": "VI · Resined Leather",
+   "short": "Resined Leather",
+   "start": 86.39,
+   "end": 104.06,
+   "startBeatIndex": 159,
+   "endBeatIndex": 192,
+   "narrative": "Verse II — iron mask, lessons of fearlessness, vengeance in the screams of evil men.",
+   "palette": "amber",
+   "contour": "rising"
+  },
+  {
+   "id": "chorus2",
+   "title": "VII · One Man and His Honour",
+   "short": "One Man and His Honour",
+   "start": 104.06,
+   "end": 121.2,
+   "startBeatIndex": 192,
+   "endBeatIndex": 223,
+   "narrative": "Chorus II — the fortress ramparts under a blood moon.",
+   "palette": "bloodmoon",
+   "contour": "falling"
+  },
+  {
+   "id": "hall",
+   "title": "VIII · Hall of Mirrors",
+   "short": "Hall of Mirrors",
+   "start": 121.2,
+   "end": 137.1,
+   "startBeatIndex": 223,
+   "endBeatIndex": 252,
+   "narrative": "Instrumental break — thrown steel answers distant sentinels among mirrored pillars.",
+   "palette": "violetstorm",
+   "contour": "rising"
+  },
+  {
+   "id": "solo1",
+   "title": "IX · Storm of Steel",
+   "short": "Storm of Steel",
+   "start": 137.1,
+   "end": 156.7,
+   "startBeatIndex": 252,
+   "endBeatIndex": 288,
+   "narrative": "Guitar solo I — flurries of parries and ripostes against the crimson duelists.",
+   "palette": "storm",
+   "contour": "wave"
+  },
+  {
+   "id": "solo2",
+   "title": "X · Ascent Through Thunder",
+   "short": "Ascent Through Thunder",
+   "start": 156.7,
+   "end": 174.54,
+   "startBeatIndex": 288,
+   "endBeatIndex": 320,
+   "narrative": "Guitar solo II — an ascending run of platforms, aerial slashes and blade-waves.",
+   "palette": "stormfire",
+   "contour": "rising"
+  },
+  {
+   "id": "bridge",
+   "title": "XI · The Corner Forgotten",
+   "short": "The Corner Forgotten",
+   "start": 174.54,
+   "end": 190.53,
+   "startBeatIndex": 320,
+   "endBeatIndex": 350,
+   "narrative": "The storm breaks. Clean arpeggios over a quiet, ash-lit garden — one man remembering why he carries the blade.",
+   "palette": "ashenmoon",
+   "contour": "falling"
+  },
+  {
+   "id": "final1",
+   "title": "XII · Flash of the Blade — Final Stand",
+   "short": "Final Stand",
+   "start": 190.53,
+   "end": 208.33,
+   "startBeatIndex": 350,
+   "endBeatIndex": 383,
+   "narrative": "Final chorus I — the rival waits at the gate; every lesson converges into one duel.",
+   "palette": "inferno",
+   "contour": "rising"
+  },
+  {
+   "id": "final2",
+   "title": "XIII · One Man and His Honour",
+   "short": "Final Chorus",
+   "start": 208.33,
+   "end": 225.74,
+   "startBeatIndex": 383,
+   "endBeatIndex": 415,
+   "narrative": "Final chorus II — the last gauntlet, a sky tearing open, every blade point honed to the final stroke.",
+   "palette": "inferno",
+   "contour": "falling"
+  },
+  {
+   "id": "coda",
+   "title": "XIV · One Man’s Legend",
+   "short": "Coda",
+   "start": 225.74,
+   "end": 245.5733,
+   "startBeatIndex": 415,
+   "endBeatIndex": 452,
+   "narrative": "Outro — the storm exhales. One final arc of rings, one last flash, and the swordsman walks into legend.",
+   "palette": "goldendawn",
+   "contour": "falling"
+  }
+ ],
+ "prompts": [
+  {
+   "t": 1.5,
+   "dur": 4.3,
+   "title": "JUMP",
+   "keys": [
+    "W",
+    "↑",
+    "SPACE"
+   ],
+   "sub": "Leap the dawn embers and gather the high rings",
+   "action": "jump",
+   "style": "tutorial"
+  },
+  {
+   "t": 6.55,
+   "dur": 3.75,
+   "title": "SLASH",
+   "keys": [
+    "J",
+    "Z"
+   ],
+   "sub": "Strike the moment a foe crosses the silver mark",
+   "action": "slash",
+   "style": "tutorial"
+  },
+  {
+   "t": 18.3,
+   "dur": 3.15,
+   "title": "SLIDE",
+   "keys": [
+    "S",
+    "↓"
+   ],
+   "sub": "Duck beneath sweeping beams on the beat",
+   "action": "slide",
+   "style": "tutorial"
+  },
+  {
+   "t": 24.05,
+   "dur": 2.1,
+   "title": "PARRY",
+   "keys": [
+    "L",
+    "C"
+   ],
+   "sub": "Turn a duelist’s blade — then SLASH to riposte",
+   "action": "guard",
+   "style": "tutorial"
+  },
+  {
+   "t": 51.9,
+   "dur": 2.35,
+   "title": "BREAK & FOLLOW",
+   "keys": [
+    "J",
+    "Z",
+    "J",
+    "Z"
+   ],
+   "sub": "Shatter the shield, then strike again on the half-beat",
+   "action": "slash",
+   "style": "tutorial"
+  },
+  {
+   "t": 69.95,
+   "dur": 1.7,
+   "title": "HURL",
+   "keys": [
+    "K",
+    "X"
+   ],
+   "sub": "Throw steel at distant and aerial foes before they loose",
+   "action": "throw",
+   "style": "tutorial"
+  },
+  {
+   "t": 241.75,
+   "dur": 1.55,
+   "title": "FINAL FLASH",
+   "keys": [
+    "J",
+    "Z"
+   ],
+   "sub": "Turn his last thrust — then end it",
+   "action": "slash",
+   "style": "climax"
+  }
+ ],
+ "rings": [
+  {
+   "t": 1.2423,
+   "h": 54.0,
+   "kind": "ember",
+   "beat": 2.0,
+   "id": "r001"
+  },
+  {
+   "t": 1.5209,
+   "h": 54.0,
+   "kind": "ember",
+   "beat": 2.5,
+   "id": "r002"
+  },
+  {
+   "t": 1.7995,
+   "h": 54.0,
+   "kind": "ember",
+   "beat": 3.0,
+   "id": "r003"
+  },
+  {
+   "t": 2.0608,
+   "h": 54.0,
+   "kind": "ember",
+   "beat": 3.5,
+   "id": "r004"
+  },
+  {
+   "t": 3.3669,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 6.0,
+   "id": "r005"
+  },
+  {
+   "t": 3.6397,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 6.5,
+   "id": "r006"
+  },
+  {
+   "t": 3.9126,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 7.0,
+   "id": "r007"
+  },
+  {
+   "t": 4.1796,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 7.5,
+   "id": "r008"
+  },
+  {
+   "t": 4.4466,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 8.0,
+   "id": "r009"
+  },
+  {
+   "t": 5.5263,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 10.0,
+   "id": "r010"
+  },
+  {
+   "t": 5.7875,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 10.5,
+   "id": "r011"
+  },
+  {
+   "t": 6.0488,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 11.0,
+   "id": "r012"
+  },
+  {
+   "t": 6.3216,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 11.5,
+   "id": "r013"
+  },
+  {
+   "t": 11.9234,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 22.0,
+   "id": "r014"
+  },
+  {
+   "t": 12.202,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 22.5,
+   "id": "r015"
+  },
+  {
+   "t": 12.4807,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 23.0,
+   "id": "r016"
+  },
+  {
+   "t": 14.6634,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 27.0,
+   "id": "r017"
+  },
+  {
+   "t": 14.9305,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 27.5,
+   "id": "r018"
+  },
+  {
+   "t": 15.1975,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 28.0,
+   "id": "r019"
+  },
+  {
+   "t": 15.4761,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 28.5,
+   "id": "r020"
+  },
+  {
+   "t": 15.7547,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 29.0,
+   "id": "r021"
+  },
+  {
+   "t": 16.2888,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 30.0,
+   "id": "r022"
+  },
+  {
+   "t": 16.5617,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 30.5,
+   "id": "r023"
+  },
+  {
+   "t": 16.8345,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 31.0,
+   "id": "r024"
+  },
+  {
+   "t": 17.1015,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 31.5,
+   "id": "r025"
+  },
+  {
+   "t": 18.1928,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 33.5,
+   "id": "r026"
+  },
+  {
+   "t": 18.4715,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 34.0,
+   "id": "r027"
+  },
+  {
+   "t": 18.7501,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 34.5,
+   "id": "r028"
+  },
+  {
+   "t": 19.0288,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 35.0,
+   "id": "r029"
+  },
+  {
+   "t": 20.2432,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 37.2,
+   "id": "r030"
+  },
+  {
+   "t": 20.4939,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 37.65,
+   "id": "r031"
+  },
+  {
+   "t": 20.7447,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 38.1,
+   "id": "r032"
+  },
+  {
+   "t": 21.8151,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 40.0,
+   "id": "r033"
+  },
+  {
+   "t": 21.9544,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 40.25,
+   "id": "r034"
+  },
+  {
+   "t": 23.487,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 43.0,
+   "id": "r035"
+  },
+  {
+   "t": 23.754,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 43.5,
+   "id": "r036"
+  },
+  {
+   "t": 24.021,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 44.0,
+   "id": "r037"
+  },
+  {
+   "t": 24.2996,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 44.5,
+   "id": "r038"
+  },
+  {
+   "t": 24.5783,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 45.0,
+   "id": "r039"
+  },
+  {
+   "t": 25.3968,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 46.5,
+   "id": "r040"
+  },
+  {
+   "t": 25.658,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 47.0,
+   "id": "r041"
+  },
+  {
+   "t": 25.9308,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 47.5,
+   "id": "r042"
+  },
+  {
+   "t": 27.5969,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 50.5,
+   "id": "r043"
+  },
+  {
+   "t": 27.7363,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 50.75,
+   "id": "r044"
+  },
+  {
+   "t": 28.1484,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 51.5,
+   "id": "r045"
+  },
+  {
+   "t": 28.4212,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 52.0,
+   "id": "r046"
+  },
+  {
+   "t": 28.694,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 52.5,
+   "id": "r047"
+  },
+  {
+   "t": 28.9669,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 53.0,
+   "id": "r048"
+  },
+  {
+   "t": 29.2456,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 53.5,
+   "id": "r049"
+  },
+  {
+   "t": 30.6503,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 56.0,
+   "id": "r050"
+  },
+  {
+   "t": 30.7896,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 56.25,
+   "id": "r051"
+  },
+  {
+   "t": 33.1349,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 60.5,
+   "id": "r052"
+  },
+  {
+   "t": 33.4135,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 61.0,
+   "id": "r053"
+  },
+  {
+   "t": 33.6631,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 61.5,
+   "id": "r054"
+  },
+  {
+   "t": 33.9127,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 62.0,
+   "id": "r055"
+  },
+  {
+   "t": 34.1855,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 62.5,
+   "id": "r056"
+  },
+  {
+   "t": 35.7704,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 65.5,
+   "id": "r057"
+  },
+  {
+   "t": 36.0374,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 66.0,
+   "id": "r058"
+  },
+  {
+   "t": 36.3044,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 66.5,
+   "id": "r059"
+  },
+  {
+   "t": 36.5714,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 67.0,
+   "id": "r060"
+  },
+  {
+   "t": 36.8384,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 67.5,
+   "id": "r061"
+  },
+  {
+   "t": 37.6279,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 69.0,
+   "id": "r062"
+  },
+  {
+   "t": 37.7614,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 69.25,
+   "id": "r063"
+  },
+  {
+   "t": 40.0428,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 73.5,
+   "id": "r064"
+  },
+  {
+   "t": 40.3098,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 74.0,
+   "id": "r065"
+  },
+  {
+   "t": 40.5769,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 74.5,
+   "id": "r066"
+  },
+  {
+   "t": 40.8439,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 75.0,
+   "id": "r067"
+  },
+  {
+   "t": 41.1051,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 75.5,
+   "id": "r068"
+  },
+  {
+   "t": 41.9236,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 77.0,
+   "id": "r069"
+  },
+  {
+   "t": 42.0513,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 77.25,
+   "id": "r070"
+  },
+  {
+   "t": 42.9685,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 79.0,
+   "id": "r071"
+  },
+  {
+   "t": 43.2356,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 79.5,
+   "id": "r072"
+  },
+  {
+   "t": 43.5026,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 80.0,
+   "id": "r073"
+  },
+  {
+   "t": 43.7638,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 80.5,
+   "id": "r074"
+  },
+  {
+   "t": 44.025,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 81.0,
+   "id": "r075"
+  },
+  {
+   "t": 45.604,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 84.0,
+   "id": "r076"
+  },
+  {
+   "t": 45.7375,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 84.25,
+   "id": "r077"
+  },
+  {
+   "t": 46.9682,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 86.5,
+   "id": "r078"
+  },
+  {
+   "t": 47.241,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 87.0,
+   "id": "r079"
+  },
+  {
+   "t": 47.5196,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 87.5,
+   "id": "r080"
+  },
+  {
+   "t": 47.7983,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 88.0,
+   "id": "r081"
+  },
+  {
+   "t": 48.0595,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 88.5,
+   "id": "r082"
+  },
+  {
+   "t": 49.9345,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 92.0,
+   "id": "r083"
+  },
+  {
+   "t": 50.0477,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 92.25,
+   "id": "r084"
+  },
+  {
+   "t": 50.6891,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 93.5,
+   "id": "r085"
+  },
+  {
+   "t": 50.991,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 94.0,
+   "id": "r086"
+  },
+  {
+   "t": 51.2696,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 94.5,
+   "id": "r087"
+  },
+  {
+   "t": 54.8688,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 101.0,
+   "id": "r088"
+  },
+  {
+   "t": 55.1358,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 101.5,
+   "id": "r089"
+  },
+  {
+   "t": 55.4028,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 102.0,
+   "id": "r090"
+  },
+  {
+   "t": 55.6814,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 102.5,
+   "id": "r091"
+  },
+  {
+   "t": 55.9601,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 103.0,
+   "id": "r092"
+  },
+  {
+   "t": 56.5058,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 104.0,
+   "id": "r093"
+  },
+  {
+   "t": 56.6509,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 104.25,
+   "id": "r094"
+  },
+  {
+   "t": 58.7465,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 108.0,
+   "id": "r095"
+  },
+  {
+   "t": 59.0194,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 108.5,
+   "id": "r096"
+  },
+  {
+   "t": 59.2922,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 109.0,
+   "id": "r097"
+  },
+  {
+   "t": 59.5825,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 109.5,
+   "id": "r098"
+  },
+  {
+   "t": 59.8727,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 110.0,
+   "id": "r099"
+  },
+  {
+   "t": 61.8464,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 113.5,
+   "id": "r100"
+  },
+  {
+   "t": 61.9857,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 113.75,
+   "id": "r101"
+  },
+  {
+   "t": 63.7736,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 117.0,
+   "id": "r102"
+  },
+  {
+   "t": 64.0406,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 117.5,
+   "id": "r103"
+  },
+  {
+   "t": 64.3077,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 118.0,
+   "id": "r104"
+  },
+  {
+   "t": 64.5863,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 118.5,
+   "id": "r105"
+  },
+  {
+   "t": 64.8649,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 119.0,
+   "id": "r106"
+  },
+  {
+   "t": 66.5136,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 122.0,
+   "id": "r107"
+  },
+  {
+   "t": 66.6529,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 122.25,
+   "id": "r108"
+  },
+  {
+   "t": 68.7195,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 126.0,
+   "id": "r109"
+  },
+  {
+   "t": 68.9981,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 126.5,
+   "id": "r110"
+  },
+  {
+   "t": 69.2767,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 127.0,
+   "id": "r111"
+  },
+  {
+   "t": 69.5496,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 127.5,
+   "id": "r112"
+  },
+  {
+   "t": 69.8224,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 128.0,
+   "id": "r113"
+  },
+  {
+   "t": 70.1127,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 128.5,
+   "id": "r114"
+  },
+  {
+   "t": 70.4029,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 129.0,
+   "id": "r115"
+  },
+  {
+   "t": 70.67,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 129.5,
+   "id": "r116"
+  },
+  {
+   "t": 73.3345,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 134.5,
+   "id": "r117"
+  },
+  {
+   "t": 73.4709,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 134.75,
+   "id": "r118"
+  },
+  {
+   "t": 76.5504,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 140.5,
+   "id": "r119"
+  },
+  {
+   "t": 76.8232,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 141.0,
+   "id": "r120"
+  },
+  {
+   "t": 77.0902,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 141.5,
+   "id": "r121"
+  },
+  {
+   "t": 77.3573,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 142.0,
+   "id": "r122"
+  },
+  {
+   "t": 77.6243,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 142.5,
+   "id": "r123"
+  },
+  {
+   "t": 79.7548,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 146.5,
+   "id": "r124"
+  },
+  {
+   "t": 79.8912,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 146.75,
+   "id": "r125"
+  },
+  {
+   "t": 81.8793,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 150.5,
+   "id": "r126"
+  },
+  {
+   "t": 82.1522,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 151.0,
+   "id": "r127"
+  },
+  {
+   "t": 82.4134,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 151.5,
+   "id": "r128"
+  },
+  {
+   "t": 82.6746,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 152.0,
+   "id": "r129"
+  },
+  {
+   "t": 82.9416,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 152.5,
+   "id": "r130"
+  },
+  {
+   "t": 85.3449,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 157.0,
+   "id": "r131"
+  },
+  {
+   "t": 85.6003,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 157.5,
+   "id": "r132"
+  },
+  {
+   "t": 85.8558,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 158.0,
+   "id": "r133"
+  },
+  {
+   "t": 86.1286,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 158.5,
+   "id": "r134"
+  },
+  {
+   "t": 86.4015,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 159.0,
+   "id": "r135"
+  },
+  {
+   "t": 87.4463,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 161.0,
+   "id": "r136"
+  },
+  {
+   "t": 87.7133,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 161.5,
+   "id": "r137"
+  },
+  {
+   "t": 87.9804,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 162.0,
+   "id": "r138"
+  },
+  {
+   "t": 88.2416,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 162.5,
+   "id": "r139"
+  },
+  {
+   "t": 88.5029,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 163.0,
+   "id": "r140"
+  },
+  {
+   "t": 90.9119,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 167.5,
+   "id": "r141"
+  },
+  {
+   "t": 91.0484,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 167.75,
+   "id": "r142"
+  },
+  {
+   "t": 92.2645,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 170.0,
+   "id": "r143"
+  },
+  {
+   "t": 92.5374,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 170.5,
+   "id": "r144"
+  },
+  {
+   "t": 92.8102,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 171.0,
+   "id": "r145"
+  },
+  {
+   "t": 93.0714,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 171.5,
+   "id": "r146"
+  },
+  {
+   "t": 93.3326,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 172.0,
+   "id": "r147"
+  },
+  {
+   "t": 96.537,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 178.0,
+   "id": "r148"
+  },
+  {
+   "t": 96.6705,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 178.25,
+   "id": "r149"
+  },
+  {
+   "t": 97.8605,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 180.5,
+   "id": "r150"
+  },
+  {
+   "t": 98.1275,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 181.0,
+   "id": "r151"
+  },
+  {
+   "t": 98.4004,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 181.5,
+   "id": "r152"
+  },
+  {
+   "t": 98.6732,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 182.0,
+   "id": "r153"
+  },
+  {
+   "t": 98.9519,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 182.5,
+   "id": "r154"
+  },
+  {
+   "t": 100.8443,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 186.0,
+   "id": "r155"
+  },
+  {
+   "t": 101.1055,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 186.5,
+   "id": "r156"
+  },
+  {
+   "t": 101.3667,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 187.0,
+   "id": "r157"
+  },
+  {
+   "t": 101.6512,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 187.5,
+   "id": "r158"
+  },
+  {
+   "t": 101.9356,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 188.0,
+   "id": "r159"
+  },
+  {
+   "t": 106.5447,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 196.5,
+   "id": "r160"
+  },
+  {
+   "t": 106.8234,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 197.0,
+   "id": "r161"
+  },
+  {
+   "t": 107.0905,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 197.5,
+   "id": "r162"
+  },
+  {
+   "t": 107.3575,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 198.0,
+   "id": "r163"
+  },
+  {
+   "t": 107.6303,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 198.5,
+   "id": "r164"
+  },
+  {
+   "t": 109.0177,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 201.0,
+   "id": "r165"
+  },
+  {
+   "t": 109.157,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 201.25,
+   "id": "r166"
+  },
+  {
+   "t": 110.3992,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 203.5,
+   "id": "r167"
+  },
+  {
+   "t": 110.6663,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 204.0,
+   "id": "r168"
+  },
+  {
+   "t": 110.9507,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 204.5,
+   "id": "r169"
+  },
+  {
+   "t": 111.2352,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 205.0,
+   "id": "r170"
+  },
+  {
+   "t": 111.5197,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 205.5,
+   "id": "r171"
+  },
+  {
+   "t": 113.7777,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 209.5,
+   "id": "r172"
+  },
+  {
+   "t": 114.0564,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 210.0,
+   "id": "r173"
+  },
+  {
+   "t": 114.335,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 210.5,
+   "id": "r174"
+  },
+  {
+   "t": 114.6137,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 211.0,
+   "id": "r175"
+  },
+  {
+   "t": 114.8865,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 211.5,
+   "id": "r176"
+  },
+  {
+   "t": 116.7848,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 215.0,
+   "id": "r177"
+  },
+  {
+   "t": 116.9212,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 215.25,
+   "id": "r178"
+  },
+  {
+   "t": 118.1721,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 217.5,
+   "id": "r179"
+  },
+  {
+   "t": 118.445,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 218.0,
+   "id": "r180"
+  },
+  {
+   "t": 118.7178,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 218.5,
+   "id": "r181"
+  },
+  {
+   "t": 118.9907,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 219.0,
+   "id": "r182"
+  },
+  {
+   "t": 119.2577,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 219.5,
+   "id": "r183"
+  },
+  {
+   "t": 121.524,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 223.6,
+   "id": "r184"
+  },
+  {
+   "t": 121.7991,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 224.1,
+   "id": "r185"
+  },
+  {
+   "t": 122.0835,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 224.6,
+   "id": "r186"
+  },
+  {
+   "t": 123.9249,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 228.0,
+   "id": "r187"
+  },
+  {
+   "t": 124.0642,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 228.25,
+   "id": "r188"
+  },
+  {
+   "t": 127.2221,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 234.0,
+   "id": "r189"
+  },
+  {
+   "t": 127.5007,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 234.5,
+   "id": "r190"
+  },
+  {
+   "t": 127.7794,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 235.0,
+   "id": "r191"
+  },
+  {
+   "t": 128.0581,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 235.5,
+   "id": "r192"
+  },
+  {
+   "t": 128.3367,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 236.0,
+   "id": "r193"
+  },
+  {
+   "t": 131.9009,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 242.5,
+   "id": "r194"
+  },
+  {
+   "t": 132.0403,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 242.75,
+   "id": "r195"
+  },
+  {
+   "t": 135.7497,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 249.5,
+   "id": "r196"
+  },
+  {
+   "t": 136.0225,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 250.0,
+   "id": "r197"
+  },
+  {
+   "t": 136.2953,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 250.5,
+   "id": "r198"
+  },
+  {
+   "t": 136.5682,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 251.0,
+   "id": "r199"
+  },
+  {
+   "t": 136.8352,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 251.5,
+   "id": "r200"
+  },
+  {
+   "t": 137.3251,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 252.4,
+   "id": "r201"
+  },
+  {
+   "t": 137.6038,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 252.9,
+   "id": "r202"
+  },
+  {
+   "t": 137.8638,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 253.4,
+   "id": "r203"
+  },
+  {
+   "t": 142.2512,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 261.5,
+   "id": "r204"
+  },
+  {
+   "t": 142.3819,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 261.75,
+   "id": "r205"
+  },
+  {
+   "t": 142.5125,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 262.0,
+   "id": "r206"
+  },
+  {
+   "t": 142.7853,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 262.5,
+   "id": "r207"
+  },
+  {
+   "t": 143.0581,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 263.0,
+   "id": "r208"
+  },
+  {
+   "t": 143.3193,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 263.5,
+   "id": "r209"
+  },
+  {
+   "t": 143.5806,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 264.0,
+   "id": "r210"
+  },
+  {
+   "t": 147.6499,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 271.5,
+   "id": "r211"
+  },
+  {
+   "t": 147.9227,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 272.0,
+   "id": "r212"
+  },
+  {
+   "t": 148.2072,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 272.5,
+   "id": "r213"
+  },
+  {
+   "t": 148.4916,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 273.0,
+   "id": "r214"
+  },
+  {
+   "t": 148.7703,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 273.5,
+   "id": "r215"
+  },
+  {
+   "t": 150.1518,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 276.0,
+   "id": "r216"
+  },
+  {
+   "t": 150.2882,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 276.25,
+   "id": "r217"
+  },
+  {
+   "t": 152.9034,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 281.0,
+   "id": "r218"
+  },
+  {
+   "t": 153.1762,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 281.5,
+   "id": "r219"
+  },
+  {
+   "t": 153.4491,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 282.0,
+   "id": "r220"
+  },
+  {
+   "t": 153.7277,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 282.5,
+   "id": "r221"
+  },
+  {
+   "t": 154.0063,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 283.0,
+   "id": "r222"
+  },
+  {
+   "t": 156.9228,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 288.4,
+   "id": "r223"
+  },
+  {
+   "t": 157.2014,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 288.9,
+   "id": "r224"
+  },
+  {
+   "t": 157.4707,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 289.4,
+   "id": "r225"
+  },
+  {
+   "t": 157.7912,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 290.0,
+   "id": "r226"
+  },
+  {
+   "t": 158.0641,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 290.5,
+   "id": "r227"
+  },
+  {
+   "t": 158.3369,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 291.0,
+   "id": "r228"
+  },
+  {
+   "t": 158.6097,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 291.5,
+   "id": "r229"
+  },
+  {
+   "t": 158.8825,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 292.0,
+   "id": "r230"
+  },
+  {
+   "t": 159.2099,
+   "h": 66.0,
+   "kind": "ember",
+   "beat": 292.6,
+   "id": "r231"
+  },
+  {
+   "t": 159.4828,
+   "h": 78.7,
+   "kind": "ember",
+   "beat": 293.1,
+   "id": "r232"
+  },
+  {
+   "t": 159.7556,
+   "h": 91.3,
+   "kind": "ember",
+   "beat": 293.6,
+   "id": "r233"
+  },
+  {
+   "t": 160.0296,
+   "h": 104.0,
+   "kind": "ember",
+   "beat": 294.1,
+   "id": "r234"
+  },
+  {
+   "t": 160.5312,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 295.0,
+   "id": "r235"
+  },
+  {
+   "t": 160.8098,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 295.5,
+   "id": "r236"
+  },
+  {
+   "t": 161.0884,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 296.0,
+   "id": "r237"
+  },
+  {
+   "t": 161.3786,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 296.5,
+   "id": "r238"
+  },
+  {
+   "t": 161.6689,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 297.0,
+   "id": "r239"
+  },
+  {
+   "t": 164.1535,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 301.5,
+   "id": "r240"
+  },
+  {
+   "t": 164.4205,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 302.0,
+   "id": "r241"
+  },
+  {
+   "t": 164.6992,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 302.5,
+   "id": "r242"
+  },
+  {
+   "t": 164.9778,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 303.0,
+   "id": "r243"
+  },
+  {
+   "t": 165.2565,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 303.5,
+   "id": "r244"
+  },
+  {
+   "t": 166.6728,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 306.0,
+   "id": "r245"
+  },
+  {
+   "t": 166.8121,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 306.25,
+   "id": "r246"
+  },
+  {
+   "t": 168.6059,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 309.5,
+   "id": "r247"
+  },
+  {
+   "t": 168.8787,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 310.0,
+   "id": "r248"
+  },
+  {
+   "t": 169.1574,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 310.5,
+   "id": "r249"
+  },
+  {
+   "t": 169.436,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 311.0,
+   "id": "r250"
+  },
+  {
+   "t": 169.7031,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 311.5,
+   "id": "r251"
+  },
+  {
+   "t": 172.5127,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 316.5,
+   "id": "r252"
+  },
+  {
+   "t": 172.8493,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 317.0,
+   "id": "r253"
+  },
+  {
+   "t": 173.1628,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 317.5,
+   "id": "r254"
+  },
+  {
+   "t": 173.4763,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 318.0,
+   "id": "r255"
+  },
+  {
+   "t": 173.7375,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 318.5,
+   "id": "r256"
+  },
+  {
+   "t": 175.0901,
+   "h": 104.0,
+   "kind": "ember",
+   "beat": 321.0,
+   "id": "r257"
+  },
+  {
+   "t": 175.3513,
+   "h": 90.7,
+   "kind": "ember",
+   "beat": 321.5,
+   "id": "r258"
+  },
+  {
+   "t": 175.6125,
+   "h": 77.3,
+   "kind": "ember",
+   "beat": 322.0,
+   "id": "r259"
+  },
+  {
+   "t": 175.8912,
+   "h": 64.0,
+   "kind": "ember",
+   "beat": 322.5,
+   "id": "r260"
+  },
+  {
+   "t": 176.4368,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 323.5,
+   "id": "r261"
+  },
+  {
+   "t": 176.7039,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 324.0,
+   "id": "r262"
+  },
+  {
+   "t": 176.9767,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 324.5,
+   "id": "r263"
+  },
+  {
+   "t": 177.2495,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 325.0,
+   "id": "r264"
+  },
+  {
+   "t": 177.505,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 325.5,
+   "id": "r265"
+  },
+  {
+   "t": 178.0332,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 326.5,
+   "id": "r266"
+  },
+  {
+   "t": 178.306,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 327.0,
+   "id": "r267"
+  },
+  {
+   "t": 178.5905,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 327.5,
+   "id": "r268"
+  },
+  {
+   "t": 178.8749,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 328.0,
+   "id": "r269"
+  },
+  {
+   "t": 179.3974,
+   "h": 64.0,
+   "kind": "ember",
+   "beat": 329.0,
+   "id": "r270"
+  },
+  {
+   "t": 179.676,
+   "h": 76.0,
+   "kind": "ember",
+   "beat": 329.5,
+   "id": "r271"
+  },
+  {
+   "t": 179.9546,
+   "h": 88.0,
+   "kind": "ember",
+   "beat": 330.0,
+   "id": "r272"
+  },
+  {
+   "t": 180.21,
+   "h": 100.0,
+   "kind": "ember",
+   "beat": 330.5,
+   "id": "r273"
+  },
+  {
+   "t": 180.4655,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 331.0,
+   "id": "r274"
+  },
+  {
+   "t": 180.7325,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 331.5,
+   "id": "r275"
+  },
+  {
+   "t": 180.9995,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 332.0,
+   "id": "r276"
+  },
+  {
+   "t": 181.2665,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 332.5,
+   "id": "r277"
+  },
+  {
+   "t": 181.5336,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 333.0,
+   "id": "r278"
+  },
+  {
+   "t": 182.3405,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 334.5,
+   "id": "r279"
+  },
+  {
+   "t": 182.4711,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 334.75,
+   "id": "r280"
+  },
+  {
+   "t": 183.1358,
+   "h": 104.0,
+   "kind": "ember",
+   "beat": 336.0,
+   "id": "r281"
+  },
+  {
+   "t": 183.4028,
+   "h": 90.7,
+   "kind": "ember",
+   "beat": 336.5,
+   "id": "r282"
+  },
+  {
+   "t": 183.6698,
+   "h": 77.3,
+   "kind": "ember",
+   "beat": 337.0,
+   "id": "r283"
+  },
+  {
+   "t": 183.9427,
+   "h": 64.0,
+   "kind": "ember",
+   "beat": 337.5,
+   "id": "r284"
+  },
+  {
+   "t": 184.4709,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 338.5,
+   "id": "r285"
+  },
+  {
+   "t": 184.7263,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 339.0,
+   "id": "r286"
+  },
+  {
+   "t": 184.9875,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 339.5,
+   "id": "r287"
+  },
+  {
+   "t": 185.2488,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 340.0,
+   "id": "r288"
+  },
+  {
+   "t": 185.5159,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 340.5,
+   "id": "r289"
+  },
+  {
+   "t": 186.0499,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 341.5,
+   "id": "r290"
+  },
+  {
+   "t": 186.3169,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 342.0,
+   "id": "r291"
+  },
+  {
+   "t": 186.584,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 342.5,
+   "id": "r292"
+  },
+  {
+   "t": 186.851,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 343.0,
+   "id": "r293"
+  },
+  {
+   "t": 186.9816,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 343.25,
+   "id": "r294"
+  },
+  {
+   "t": 187.6463,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 344.5,
+   "id": "r295"
+  },
+  {
+   "t": 187.9191,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 345.0,
+   "id": "r296"
+  },
+  {
+   "t": 188.1861,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 345.5,
+   "id": "r297"
+  },
+  {
+   "t": 188.4532,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 346.0,
+   "id": "r298"
+  },
+  {
+   "t": 188.7202,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 346.5,
+   "id": "r299"
+  },
+  {
+   "t": 189.2426,
+   "h": 104.0,
+   "kind": "ember",
+   "beat": 347.5,
+   "id": "r300"
+  },
+  {
+   "t": 189.498,
+   "h": 90.7,
+   "kind": "ember",
+   "beat": 348.0,
+   "id": "r301"
+  },
+  {
+   "t": 189.7651,
+   "h": 77.3,
+   "kind": "ember",
+   "beat": 348.5,
+   "id": "r302"
+  },
+  {
+   "t": 190.0321,
+   "h": 64.0,
+   "kind": "ember",
+   "beat": 349.0,
+   "id": "r303"
+  },
+  {
+   "t": 190.9307,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 350.8,
+   "id": "r304"
+  },
+  {
+   "t": 191.1804,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 351.3,
+   "id": "r305"
+  },
+  {
+   "t": 191.43,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 351.8,
+   "id": "r306"
+  },
+  {
+   "t": 193.4687,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 356.0,
+   "id": "r307"
+  },
+  {
+   "t": 193.7473,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 356.5,
+   "id": "r308"
+  },
+  {
+   "t": 194.0259,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 357.0,
+   "id": "r309"
+  },
+  {
+   "t": 195.1405,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 359.0,
+   "id": "r310"
+  },
+  {
+   "t": 195.4076,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 359.5,
+   "id": "r311"
+  },
+  {
+   "t": 195.9532,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 360.5,
+   "id": "r312"
+  },
+  {
+   "t": 196.0925,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 360.75,
+   "id": "r313"
+  },
+  {
+   "t": 196.3386,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 361.2,
+   "id": "r314"
+  },
+  {
+   "t": 196.5523,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 361.6,
+   "id": "r315"
+  },
+  {
+   "t": 198.1777,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 364.6,
+   "id": "r316"
+  },
+  {
+   "t": 198.4482,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 365.1,
+   "id": "r317"
+  },
+  {
+   "t": 198.7326,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 365.6,
+   "id": "r318"
+  },
+  {
+   "t": 199.0159,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 366.1,
+   "id": "r319"
+  },
+  {
+   "t": 199.2946,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 366.6,
+   "id": "r320"
+  },
+  {
+   "t": 200.1316,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 368.1,
+   "id": "r321"
+  },
+  {
+   "t": 200.416,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 368.6,
+   "id": "r322"
+  },
+  {
+   "t": 202.4792,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 372.3,
+   "id": "r323"
+  },
+  {
+   "t": 202.752,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 372.8,
+   "id": "r324"
+  },
+  {
+   "t": 203.0213,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 373.3,
+   "id": "r325"
+  },
+  {
+   "t": 204.2799,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 375.6,
+   "id": "r326"
+  },
+  {
+   "t": 204.555,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 376.1,
+   "id": "r327"
+  },
+  {
+   "t": 204.8394,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 376.6,
+   "id": "r328"
+  },
+  {
+   "t": 205.1193,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 377.1,
+   "id": "r329"
+  },
+  {
+   "t": 205.3805,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 377.6,
+   "id": "r330"
+  },
+  {
+   "t": 205.4327,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 377.7,
+   "id": "r331"
+  },
+  {
+   "t": 205.6986,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 378.2,
+   "id": "r332"
+  },
+  {
+   "t": 209.978,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 386.0,
+   "id": "r333"
+  },
+  {
+   "t": 210.2567,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 386.5,
+   "id": "r334"
+  },
+  {
+   "t": 210.5899,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 387.1,
+   "id": "r335"
+  },
+  {
+   "t": 210.8627,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 387.6,
+   "id": "r336"
+  },
+  {
+   "t": 211.1356,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 388.1,
+   "id": "r337"
+  },
+  {
+   "t": 211.4084,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 388.6,
+   "id": "r338"
+  },
+  {
+   "t": 211.6801,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 389.1,
+   "id": "r339"
+  },
+  {
+   "t": 213.5249,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 392.5,
+   "id": "r340"
+  },
+  {
+   "t": 213.6671,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 392.75,
+   "id": "r341"
+  },
+  {
+   "t": 213.8627,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 393.1,
+   "id": "r342"
+  },
+  {
+   "t": 214.0763,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 393.5,
+   "id": "r343"
+  },
+  {
+   "t": 214.9529,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 395.1,
+   "id": "r344"
+  },
+  {
+   "t": 215.2141,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 395.6,
+   "id": "r345"
+  },
+  {
+   "t": 216.6167,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 398.2,
+   "id": "r346"
+  },
+  {
+   "t": 216.8442,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 398.6,
+   "id": "r347"
+  },
+  {
+   "t": 217.0717,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 399.0,
+   "id": "r348"
+  },
+  {
+   "t": 220.0846,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 404.5,
+   "id": "r349"
+  },
+  {
+   "t": 220.3574,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 405.0,
+   "id": "r350"
+  },
+  {
+   "t": 220.6186,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 405.5,
+   "id": "r351"
+  },
+  {
+   "t": 220.8798,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 406.0,
+   "id": "r352"
+  },
+  {
+   "t": 221.1526,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 406.5,
+   "id": "r353"
+  },
+  {
+   "t": 221.4255,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 407.0,
+   "id": "r354"
+  },
+  {
+   "t": 221.559,
+   "h": 8.0,
+   "kind": "ember",
+   "beat": 407.25,
+   "id": "r355"
+  },
+  {
+   "t": 223.0625,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 410.0,
+   "id": "r356"
+  },
+  {
+   "t": 223.3354,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 410.5,
+   "id": "r357"
+  },
+  {
+   "t": 223.6082,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 411.0,
+   "id": "r358"
+  },
+  {
+   "t": 223.8636,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 411.5,
+   "id": "r359"
+  },
+  {
+   "t": 224.119,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 412.0,
+   "id": "r360"
+  },
+  {
+   "t": 226.8241,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 417.0,
+   "id": "r361"
+  },
+  {
+   "t": 227.0969,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 417.5,
+   "id": "r362"
+  },
+  {
+   "t": 227.3698,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 418.0,
+   "id": "r363"
+  },
+  {
+   "t": 227.6484,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 418.5,
+   "id": "r364"
+  },
+  {
+   "t": 228.1941,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 419.5,
+   "id": "r365"
+  },
+  {
+   "t": 228.4611,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 420.0,
+   "id": "r366"
+  },
+  {
+   "t": 228.7339,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 420.5,
+   "id": "r367"
+  },
+  {
+   "t": 229.0068,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 421.0,
+   "id": "r368"
+  },
+  {
+   "t": 229.2738,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 421.5,
+   "id": "r369"
+  },
+  {
+   "t": 229.8613,
+   "h": 64.0,
+   "kind": "ember",
+   "beat": 422.6,
+   "id": "r370"
+  },
+  {
+   "t": 230.1283,
+   "h": 76.7,
+   "kind": "ember",
+   "beat": 423.1,
+   "id": "r371"
+  },
+  {
+   "t": 230.3954,
+   "h": 89.3,
+   "kind": "ember",
+   "beat": 423.6,
+   "id": "r372"
+  },
+  {
+   "t": 230.6636,
+   "h": 102.0,
+   "kind": "ember",
+   "beat": 424.1,
+   "id": "r373"
+  },
+  {
+   "t": 231.6887,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 426.0,
+   "id": "r374"
+  },
+  {
+   "t": 231.9558,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 426.5,
+   "id": "r375"
+  },
+  {
+   "t": 232.2228,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 427.0,
+   "id": "r376"
+  },
+  {
+   "t": 232.4898,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 427.5,
+   "id": "r377"
+  },
+  {
+   "t": 232.7568,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 428.0,
+   "id": "r378"
+  },
+  {
+   "t": 233.5579,
+   "h": 104.0,
+   "kind": "ember",
+   "beat": 429.5,
+   "id": "r379"
+  },
+  {
+   "t": 233.8249,
+   "h": 90.7,
+   "kind": "ember",
+   "beat": 430.0,
+   "id": "r380"
+  },
+  {
+   "t": 234.0919,
+   "h": 77.3,
+   "kind": "ember",
+   "beat": 430.5,
+   "id": "r381"
+  },
+  {
+   "t": 234.359,
+   "h": 64.0,
+   "kind": "ember",
+   "beat": 431.0,
+   "id": "r382"
+  },
+  {
+   "t": 235.1601,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 432.5,
+   "id": "r383"
+  },
+  {
+   "t": 235.4271,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 433.0,
+   "id": "r384"
+  },
+  {
+   "t": 235.6941,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 433.5,
+   "id": "r385"
+  },
+  {
+   "t": 235.9612,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 434.0,
+   "id": "r386"
+  },
+  {
+   "t": 236.4952,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 435.0,
+   "id": "r387"
+  },
+  {
+   "t": 236.7622,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 435.5,
+   "id": "r388"
+  },
+  {
+   "t": 237.0293,
+   "h": 175.0,
+   "kind": "ember",
+   "beat": 436.0,
+   "id": "r389"
+  },
+  {
+   "t": 237.3021,
+   "h": 135.0,
+   "kind": "ember",
+   "beat": 436.5,
+   "id": "r390"
+  },
+  {
+   "t": 237.575,
+   "h": 70.0,
+   "kind": "ember",
+   "beat": 437.0,
+   "id": "r391"
+  },
+  {
+   "t": 238.0022,
+   "h": 64.0,
+   "kind": "ember",
+   "beat": 437.8,
+   "id": "r392"
+  },
+  {
+   "t": 238.2727,
+   "h": 77.3,
+   "kind": "ember",
+   "beat": 438.3,
+   "id": "r393"
+  },
+  {
+   "t": 238.5456,
+   "h": 90.7,
+   "kind": "ember",
+   "beat": 438.8,
+   "id": "r394"
+  },
+  {
+   "t": 238.8149,
+   "h": 104.0,
+   "kind": "ember",
+   "beat": 439.3,
+   "id": "r395"
+  },
+  {
+   "t": 240.5065,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 442.5,
+   "id": "r396"
+  },
+  {
+   "t": 240.7677,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 443.0,
+   "id": "r397"
+  },
+  {
+   "t": 241.029,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 443.5,
+   "id": "r398"
+  },
+  {
+   "t": 241.2902,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 444.0,
+   "id": "r399"
+  },
+  {
+   "t": 241.563,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 444.5,
+   "id": "r400"
+  },
+  {
+   "t": 241.8358,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 445.0,
+   "id": "r401"
+  },
+  {
+   "t": 242.0913,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 445.5,
+   "id": "r402"
+  },
+  {
+   "t": 242.3467,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 446.0,
+   "id": "r403"
+  },
+  {
+   "t": 244.062,
+   "h": 104.0,
+   "kind": "ember",
+   "beat": 449.25,
+   "id": "r404"
+  },
+  {
+   "t": 244.3349,
+   "h": 90.7,
+   "kind": "ember",
+   "beat": 449.75,
+   "id": "r405"
+  },
+  {
+   "t": 244.6077,
+   "h": 77.3,
+   "kind": "ember",
+   "beat": 450.25,
+   "id": "r406"
+  },
+  {
+   "t": 244.8806,
+   "h": 64.0,
+   "kind": "ember",
+   "beat": 450.75,
+   "id": "r407"
+  },
+  {
+   "t": 245.1534,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 451.25,
+   "id": "r408"
+  },
+  {
+   "t": 245.3716,
+   "h": 62.0,
+   "kind": "ember",
+   "beat": 451.65,
+   "id": "r409"
+  }
+ ],
+ "events": [
+  {
+   "id": "e001",
+   "type": "melee",
+   "t": 10.8437,
+   "beat": 20.0
+  },
+  {
+   "id": "e002",
+   "type": "melee",
+   "t": 13.0148,
+   "beat": 24.0
+  },
+  {
+   "id": "e003",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 21.8151,
+   "beat": 40.0
+  },
+  {
+   "id": "e004",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 24.021,
+   "beat": 44.0
+  },
+  {
+   "id": "e005",
+   "type": "duelist",
+   "t": 26.2037,
+   "riposte": 26.4766,
+   "beat": 48.0,
+   "riposteBeat": 48.5
+  },
+  {
+   "id": "e006",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 27.5969,
+   "beat": 50.5
+  },
+  {
+   "id": "e007",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 28.694,
+   "beat": 52.5
+  },
+  {
+   "id": "e008",
+   "type": "melee",
+   "t": 29.8087,
+   "beat": 54.5
+  },
+  {
+   "id": "e009",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 30.6503,
+   "beat": 56.0
+  },
+  {
+   "id": "e010",
+   "type": "melee",
+   "t": 31.7649,
+   "beat": 58.0
+  },
+  {
+   "id": "e011",
+   "type": "duelist",
+   "t": 32.5892,
+   "riposte": 32.8562,
+   "beat": 59.5,
+   "riposteBeat": 60.0
+  },
+  {
+   "id": "e012",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 33.6631,
+   "beat": 61.5
+  },
+  {
+   "id": "e013",
+   "type": "melee",
+   "t": 35.2305,
+   "beat": 64.5
+  },
+  {
+   "id": "e014",
+   "type": "obstacle",
+   "kind": "flame",
+   "t": 36.3044,
+   "beat": 66.5
+  },
+  {
+   "id": "e015",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 37.6279,
+   "beat": 69.0
+  },
+  {
+   "id": "e016",
+   "type": "melee",
+   "t": 38.6961,
+   "beat": 71.0
+  },
+  {
+   "id": "e017",
+   "type": "duelist",
+   "t": 39.5087,
+   "riposte": 39.7758,
+   "beat": 72.5,
+   "riposteBeat": 73.0
+  },
+  {
+   "id": "e018",
+   "type": "obstacle",
+   "kind": "flame",
+   "t": 40.5769,
+   "beat": 74.5
+  },
+  {
+   "id": "e019",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 41.9236,
+   "beat": 77.0
+  },
+  {
+   "id": "e020",
+   "type": "melee",
+   "t": 42.7015,
+   "beat": 78.5
+  },
+  {
+   "id": "e021",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 43.5026,
+   "beat": 80.0
+  },
+  {
+   "id": "e022",
+   "type": "duelist",
+   "t": 44.5707,
+   "riposte": 44.832,
+   "beat": 82.0,
+   "riposteBeat": 82.5
+  },
+  {
+   "id": "e023",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 45.604,
+   "beat": 84.0
+  },
+  {
+   "id": "e024",
+   "type": "melee",
+   "t": 46.4167,
+   "beat": 85.5
+  },
+  {
+   "id": "e025",
+   "type": "obstacle",
+   "kind": "flame",
+   "t": 47.5196,
+   "beat": 87.5
+  },
+  {
+   "id": "e026",
+   "type": "duelist",
+   "t": 48.5994,
+   "riposte": 48.878,
+   "beat": 89.5,
+   "riposteBeat": 90.0
+  },
+  {
+   "id": "e027",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 49.9345,
+   "beat": 92.0
+  },
+  {
+   "id": "e028",
+   "type": "melee",
+   "t": 52.3552,
+   "beat": 96.5
+  },
+  {
+   "id": "e029",
+   "type": "duelist",
+   "t": 53.1969,
+   "riposte": 53.4813,
+   "beat": 98.0,
+   "riposteBeat": 98.5
+  },
+  {
+   "id": "e030",
+   "type": "shield",
+   "t": 54.3115,
+   "followUp": 54.5902,
+   "beat": 100.0,
+   "followBeat": 100.5
+  },
+  {
+   "id": "e031",
+   "type": "obstacle",
+   "kind": "flame",
+   "t": 55.4028,
+   "beat": 102.0
+  },
+  {
+   "id": "e032",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 56.5058,
+   "beat": 104.0
+  },
+  {
+   "id": "e033",
+   "type": "shield",
+   "t": 57.6319,
+   "followUp": 57.9222,
+   "beat": 106.0,
+   "followBeat": 106.5
+  },
+  {
+   "id": "e034",
+   "type": "melee",
+   "t": 58.4794,
+   "beat": 107.5
+  },
+  {
+   "id": "e035",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 59.2922,
+   "beat": 109.0
+  },
+  {
+   "id": "e036",
+   "type": "duelist",
+   "t": 60.4415,
+   "riposte": 60.7259,
+   "beat": 111.0,
+   "riposteBeat": 111.5
+  },
+  {
+   "id": "e037",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 61.8464,
+   "beat": 113.5
+  },
+  {
+   "id": "e038",
+   "type": "shield",
+   "t": 62.4036,
+   "followUp": 62.6823,
+   "beat": 114.5,
+   "followBeat": 115.0
+  },
+  {
+   "id": "e039",
+   "type": "melee",
+   "t": 63.5066,
+   "beat": 116.5
+  },
+  {
+   "id": "e040",
+   "type": "obstacle",
+   "kind": "flame",
+   "t": 64.3077,
+   "beat": 118.0
+  },
+  {
+   "id": "e041",
+   "type": "duelist",
+   "t": 65.399,
+   "riposte": 65.6834,
+   "beat": 120.0,
+   "riposteBeat": 120.5
+  },
+  {
+   "id": "e042",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 66.5136,
+   "beat": 122.0
+  },
+  {
+   "id": "e043",
+   "type": "shield",
+   "t": 67.3379,
+   "followUp": 67.6049,
+   "beat": 123.5,
+   "followBeat": 124.0
+  },
+  {
+   "id": "e044",
+   "type": "melee",
+   "t": 68.4408,
+   "beat": 125.5
+  },
+  {
+   "id": "e045",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 69.2767,
+   "beat": 127.0
+  },
+  {
+   "id": "e046",
+   "type": "melee",
+   "t": 70.937,
+   "beat": 130.0
+  },
+  {
+   "id": "e047",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 72.2663,
+   "beat": 132.5,
+   "h": 200
+  },
+  {
+   "id": "e048",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 73.3345,
+   "beat": 134.5
+  },
+  {
+   "id": "e049",
+   "type": "duelist",
+   "t": 74.1297,
+   "riposte": 74.4025,
+   "beat": 136.0,
+   "riposteBeat": 136.5
+  },
+  {
+   "id": "e050",
+   "type": "ranged",
+   "form": "ground",
+   "t": 75.2094,
+   "beat": 138.0
+  },
+  {
+   "id": "e051",
+   "type": "shield",
+   "t": 76.0164,
+   "followUp": 76.2776,
+   "beat": 139.5,
+   "followBeat": 140.0
+  },
+  {
+   "id": "e052",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 77.0902,
+   "beat": 141.5
+  },
+  {
+   "id": "e053",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 78.1525,
+   "beat": 143.5,
+   "h": 235
+  },
+  {
+   "id": "e054",
+   "type": "melee",
+   "t": 78.9478,
+   "beat": 145.0
+  },
+  {
+   "id": "e055",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 79.7548,
+   "beat": 146.5
+  },
+  {
+   "id": "e056",
+   "type": "duelist",
+   "t": 80.55,
+   "riposte": 80.817,
+   "beat": 148.0,
+   "riposteBeat": 148.5
+  },
+  {
+   "id": "e057",
+   "type": "ranged",
+   "form": "ground",
+   "t": 81.6065,
+   "beat": 150.0
+  },
+  {
+   "id": "e058",
+   "type": "obstacle",
+   "kind": "flame",
+   "t": 82.4134,
+   "beat": 151.5
+  },
+  {
+   "id": "e059",
+   "type": "shield",
+   "t": 83.2087,
+   "followUp": 83.4815,
+   "beat": 153.0,
+   "followBeat": 153.5
+  },
+  {
+   "id": "e060",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 84.2768,
+   "beat": 155.0,
+   "h": 190
+  },
+  {
+   "id": "e061",
+   "type": "melee",
+   "t": 85.0721,
+   "beat": 156.5
+  },
+  {
+   "id": "e062",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 85.8558,
+   "beat": 158.0
+  },
+  {
+   "id": "e063",
+   "type": "melee",
+   "t": 87.1735,
+   "beat": 160.5
+  },
+  {
+   "id": "e064",
+   "type": "obstacle",
+   "kind": "flame",
+   "t": 87.9804,
+   "beat": 162.0
+  },
+  {
+   "id": "e065",
+   "type": "duelist",
+   "t": 89.0253,
+   "riposte": 89.2923,
+   "beat": 164.0,
+   "riposteBeat": 164.5
+  },
+  {
+   "id": "e066",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 90.105,
+   "beat": 166.0,
+   "h": 220
+  },
+  {
+   "id": "e067",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 90.9119,
+   "beat": 167.5
+  },
+  {
+   "id": "e068",
+   "type": "shield",
+   "t": 91.7188,
+   "followUp": 91.9916,
+   "beat": 169.0,
+   "followBeat": 169.5
+  },
+  {
+   "id": "e069",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 92.8102,
+   "beat": 171.0
+  },
+  {
+   "id": "e070",
+   "type": "melee",
+   "t": 93.8783,
+   "beat": 173.0
+  },
+  {
+   "id": "e071",
+   "type": "ranged",
+   "form": "ground",
+   "t": 94.6504,
+   "beat": 174.5
+  },
+  {
+   "id": "e072",
+   "type": "duelist",
+   "t": 95.4688,
+   "riposte": 95.7242,
+   "beat": 176.0,
+   "riposteBeat": 176.5
+  },
+  {
+   "id": "e073",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 96.537,
+   "beat": 178.0
+  },
+  {
+   "id": "e074",
+   "type": "shield",
+   "t": 97.3323,
+   "followUp": 97.5935,
+   "beat": 179.5,
+   "followBeat": 180.0
+  },
+  {
+   "id": "e075",
+   "type": "obstacle",
+   "kind": "flame",
+   "t": 98.4004,
+   "beat": 181.5
+  },
+  {
+   "id": "e076",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 99.4975,
+   "beat": 183.5,
+   "h": 200
+  },
+  {
+   "id": "e077",
+   "type": "duelist",
+   "t": 100.3102,
+   "riposte": 100.5772,
+   "beat": 185.0,
+   "riposteBeat": 185.5
+  },
+  {
+   "id": "e078",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 101.3667,
+   "beat": 187.0
+  },
+  {
+   "id": "e079",
+   "type": "melee",
+   "t": 102.2142,
+   "beat": 188.5
+  },
+  {
+   "id": "e080",
+   "type": "shield",
+   "t": 102.9805,
+   "followUp": 103.2592,
+   "beat": 190.0,
+   "followBeat": 190.5
+  },
+  {
+   "id": "e081",
+   "type": "shield",
+   "t": 104.8904,
+   "followUp": 105.1632,
+   "beat": 193.5,
+   "followBeat": 194.0
+  },
+  {
+   "id": "e082",
+   "type": "duelist",
+   "t": 105.9991,
+   "riposte": 106.2661,
+   "beat": 195.5,
+   "riposteBeat": 196.0
+  },
+  {
+   "id": "e083",
+   "type": "obstacle",
+   "kind": "flame",
+   "t": 107.0905,
+   "beat": 197.5
+  },
+  {
+   "id": "e084",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 108.176,
+   "beat": 199.5,
+   "h": 230
+  },
+  {
+   "id": "e085",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 109.0177,
+   "beat": 201.0
+  },
+  {
+   "id": "e086",
+   "type": "shield",
+   "t": 109.8536,
+   "followUp": 110.1322,
+   "beat": 202.5,
+   "followBeat": 203.0
+  },
+  {
+   "id": "e087",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 110.9507,
+   "beat": 204.5
+  },
+  {
+   "id": "e088",
+   "type": "ranged",
+   "form": "ground",
+   "t": 111.8041,
+   "beat": 206.0
+  },
+  {
+   "id": "e089",
+   "type": "melee",
+   "t": 112.373,
+   "beat": 207.0
+  },
+  {
+   "id": "e090",
+   "type": "duelist",
+   "t": 113.2088,
+   "riposte": 113.4991,
+   "beat": 208.5,
+   "riposteBeat": 209.0
+  },
+  {
+   "id": "e091",
+   "type": "obstacle",
+   "kind": "flame",
+   "t": 114.335,
+   "beat": 210.5
+  },
+  {
+   "id": "e092",
+   "type": "shield",
+   "t": 115.1594,
+   "followUp": 115.4322,
+   "beat": 212.0,
+   "followBeat": 212.5
+  },
+  {
+   "id": "e093",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 115.972,
+   "beat": 213.5,
+   "h": 195
+  },
+  {
+   "id": "e094",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 116.7848,
+   "beat": 215.0
+  },
+  {
+   "id": "e095",
+   "type": "duelist",
+   "t": 117.6148,
+   "riposte": 117.8993,
+   "beat": 216.5,
+   "riposteBeat": 217.0
+  },
+  {
+   "id": "e096",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 118.7178,
+   "beat": 218.5
+  },
+  {
+   "id": "e097",
+   "type": "melee",
+   "t": 119.5247,
+   "beat": 220.0
+  },
+  {
+   "id": "e098",
+   "type": "shield",
+   "t": 120.082,
+   "followUp": 120.3606,
+   "beat": 221.0,
+   "followBeat": 221.5
+  },
+  {
+   "id": "e099",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 122.0266,
+   "beat": 224.5,
+   "h": 210
+  },
+  {
+   "id": "e100",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 123.1122,
+   "beat": 226.5,
+   "h": 250
+  },
+  {
+   "id": "e101",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 123.9249,
+   "beat": 228.0
+  },
+  {
+   "id": "e102",
+   "type": "ranged",
+   "form": "ground",
+   "t": 124.755,
+   "beat": 229.5
+  },
+  {
+   "id": "e103",
+   "type": "melee",
+   "t": 125.5735,
+   "beat": 231.0
+  },
+  {
+   "id": "e104",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 126.3979,
+   "beat": 232.5,
+   "h": 190
+  },
+  {
+   "id": "e105",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 126.6765,
+   "beat": 233.0,
+   "h": 245
+  },
+  {
+   "id": "e106",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 127.7794,
+   "beat": 235.0
+  },
+  {
+   "id": "e107",
+   "type": "ranged",
+   "form": "ground",
+   "t": 128.8824,
+   "beat": 237.0
+  },
+  {
+   "id": "e108",
+   "type": "duelist",
+   "t": 129.6951,
+   "riposte": 129.9737,
+   "beat": 238.5,
+   "riposteBeat": 239.0
+  },
+  {
+   "id": "e109",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 130.798,
+   "beat": 240.5,
+   "h": 230
+  },
+  {
+   "id": "e110",
+   "type": "ranged",
+   "form": "ground",
+   "t": 131.0766,
+   "beat": 241.0
+  },
+  {
+   "id": "e111",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 131.9009,
+   "beat": 242.5
+  },
+  {
+   "id": "e112",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 133.0155,
+   "beat": 244.5,
+   "h": 200
+  },
+  {
+   "id": "e113",
+   "type": "shield",
+   "t": 133.8282,
+   "followUp": 134.101,
+   "beat": 246.0,
+   "followBeat": 246.5
+  },
+  {
+   "id": "e114",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 134.9312,
+   "beat": 248.0,
+   "h": 240
+  },
+  {
+   "id": "e115",
+   "type": "ranged",
+   "form": "ground",
+   "t": 135.4768,
+   "beat": 249.0
+  },
+  {
+   "id": "e116",
+   "type": "obstacle",
+   "kind": "flame",
+   "t": 136.2953,
+   "beat": 250.5
+  },
+  {
+   "id": "e117",
+   "type": "melee",
+   "t": 137.9149,
+   "beat": 253.5
+  },
+  {
+   "id": "e118",
+   "type": "duelist",
+   "t": 138.7044,
+   "riposte": 138.9656,
+   "beat": 255.0,
+   "riposteBeat": 255.5
+  },
+  {
+   "id": "e119",
+   "type": "duelist",
+   "t": 139.7957,
+   "riposte": 140.0686,
+   "beat": 257.0,
+   "riposteBeat": 257.5
+  },
+  {
+   "id": "e120",
+   "type": "duelist",
+   "t": 140.8987,
+   "riposte": 141.1715,
+   "beat": 259.0,
+   "riposteBeat": 259.5
+  },
+  {
+   "id": "e121",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 142.2512,
+   "beat": 261.5
+  },
+  {
+   "id": "e122",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 143.0581,
+   "beat": 263.0
+  },
+  {
+   "id": "e123",
+   "type": "shield",
+   "t": 143.5806,
+   "followUp": 143.865,
+   "beat": 264.0,
+   "followBeat": 264.5
+  },
+  {
+   "id": "e124",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 144.6835,
+   "beat": 266.0,
+   "h": 215
+  },
+  {
+   "id": "e125",
+   "type": "ranged",
+   "form": "ground",
+   "t": 145.2292,
+   "beat": 267.0
+  },
+  {
+   "id": "e126",
+   "type": "melee",
+   "t": 146.3089,
+   "beat": 269.0
+  },
+  {
+   "id": "e127",
+   "type": "duelist",
+   "t": 147.1043,
+   "riposte": 147.3771,
+   "beat": 270.5,
+   "riposteBeat": 271.0
+  },
+  {
+   "id": "e128",
+   "type": "obstacle",
+   "kind": "flame",
+   "t": 148.2072,
+   "beat": 272.5
+  },
+  {
+   "id": "e129",
+   "type": "shield",
+   "t": 149.0489,
+   "followUp": 149.3276,
+   "beat": 274.0,
+   "followBeat": 274.5
+  },
+  {
+   "id": "e130",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 150.1518,
+   "beat": 276.0
+  },
+  {
+   "id": "e131",
+   "type": "duelist",
+   "t": 150.9645,
+   "riposte": 151.2316,
+   "beat": 277.5,
+   "riposteBeat": 278.0
+  },
+  {
+   "id": "e132",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 152.0675,
+   "beat": 279.5,
+   "h": 240
+  },
+  {
+   "id": "e133",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 152.3461,
+   "beat": 280.0,
+   "h": 185
+  },
+  {
+   "id": "e134",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 153.4491,
+   "beat": 282.0
+  },
+  {
+   "id": "e135",
+   "type": "melee",
+   "t": 154.2733,
+   "beat": 283.5
+  },
+  {
+   "id": "e136",
+   "type": "shield",
+   "t": 155.0861,
+   "followUp": 155.3589,
+   "beat": 285.0,
+   "followBeat": 285.5
+  },
+  {
+   "id": "e137",
+   "type": "duelist",
+   "t": 156.1774,
+   "riposte": 156.4386,
+   "beat": 287.0,
+   "riposteBeat": 287.5
+  },
+  {
+   "id": "e138",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 157.5242,
+   "beat": 289.5,
+   "h": 205
+  },
+  {
+   "id": "e139",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 158.3369,
+   "beat": 291.0
+  },
+  {
+   "id": "e140",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 160.1132,
+   "beat": 294.25,
+   "h": 255
+  },
+  {
+   "id": "e141",
+   "type": "obstacle",
+   "kind": "gap",
+   "t": 161.0884,
+   "beat": 296.0,
+   "gap": 0.42
+  },
+  {
+   "id": "e142",
+   "type": "melee",
+   "t": 162.203,
+   "beat": 298.0
+  },
+  {
+   "id": "e143",
+   "type": "shield",
+   "t": 163.0331,
+   "followUp": 163.3059,
+   "beat": 299.5,
+   "followBeat": 300.0
+  },
+  {
+   "id": "e144",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 163.8864,
+   "beat": 301.0,
+   "h": 225
+  },
+  {
+   "id": "e145",
+   "type": "obstacle",
+   "kind": "gap",
+   "t": 164.6992,
+   "beat": 302.5,
+   "gap": 0.42
+  },
+  {
+   "id": "e146",
+   "type": "duelist",
+   "t": 165.5351,
+   "riposte": 165.8195,
+   "beat": 304.0,
+   "riposteBeat": 304.5
+  },
+  {
+   "id": "e147",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 166.6728,
+   "beat": 306.0
+  },
+  {
+   "id": "e148",
+   "type": "melee",
+   "t": 167.5029,
+   "beat": 307.5
+  },
+  {
+   "id": "e149",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 168.0545,
+   "beat": 308.5,
+   "h": 190
+  },
+  {
+   "id": "e150",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 168.3331,
+   "beat": 309.0,
+   "h": 250
+  },
+  {
+   "id": "e151",
+   "type": "obstacle",
+   "kind": "gap",
+   "t": 169.1574,
+   "beat": 310.5,
+   "gap": 0.42
+  },
+  {
+   "id": "e152",
+   "type": "shield",
+   "t": 169.9701,
+   "followUp": 170.2545,
+   "beat": 312.0,
+   "followBeat": 312.5
+  },
+  {
+   "id": "e153",
+   "type": "duelist",
+   "t": 171.0846,
+   "riposte": 171.3575,
+   "beat": 314.0,
+   "riposteBeat": 314.5
+  },
+  {
+   "id": "e154",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 172.176,
+   "beat": 316.0,
+   "h": 215
+  },
+  {
+   "id": "e155",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 173.1628,
+   "beat": 317.5
+  },
+  {
+   "id": "e156",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 182.3405,
+   "beat": 334.5
+  },
+  {
+   "id": "e157",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 186.851,
+   "beat": 343.0
+  },
+  {
+   "id": "e158",
+   "type": "melee",
+   "t": 191.5298,
+   "beat": 352.0
+  },
+  {
+   "id": "e159",
+   "type": "rival",
+   "variant": 1,
+   "name": "The Crimson Rival",
+   "tStart": 192.2264,
+   "tEnd": 208.5245,
+   "beatStart": 353.5,
+   "beatEnd": 383.35,
+   "exchanges": [
+    {
+     "t": 192.6966,
+     "beat": 354.5,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 192.9346,
+     "beat": 355.0,
+     "action": "slash",
+     "label": "RIPOSTE"
+    },
+    {
+     "t": 194.0259,
+     "beat": 357.0,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 194.5832,
+     "beat": 358.0,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 194.8619,
+     "beat": 358.5,
+     "action": "slash",
+     "label": "RIPOSTE"
+    },
+    {
+     "t": 195.9532,
+     "beat": 360.5,
+     "action": "slide",
+     "label": "DUCK"
+    },
+    {
+     "t": 196.7659,
+     "beat": 362.0,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 197.3348,
+     "beat": 363.0,
+     "action": "slash",
+     "label": "STRIKE"
+    },
+    {
+     "t": 198.3913,
+     "beat": 365.0,
+     "action": "jump",
+     "label": "LEAP"
+    },
+    {
+     "t": 199.2389,
+     "beat": 366.5,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 199.5175,
+     "beat": 367.0,
+     "action": "slash",
+     "label": "RIPOSTE"
+    },
+    {
+     "t": 200.6436,
+     "beat": 369.0,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 201.2125,
+     "beat": 370.0,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 201.7698,
+     "beat": 371.0,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 202.0426,
+     "beat": 371.5,
+     "action": "slash",
+     "label": "RIPOSTE"
+    },
+    {
+     "t": 203.1282,
+     "beat": 373.5,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 203.6738,
+     "beat": 374.5,
+     "action": "slash",
+     "label": "STRIKE"
+    },
+    {
+     "t": 204.4981,
+     "beat": 376.0,
+     "action": "jump",
+     "label": "LEAP"
+    },
+    {
+     "t": 205.5895,
+     "beat": 378.0,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 206.1351,
+     "beat": 379.0,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 206.3963,
+     "beat": 379.5,
+     "action": "slash",
+     "label": "RIPOSTE"
+    },
+    {
+     "t": 207.4993,
+     "beat": 381.5,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 207.7838,
+     "beat": 382.0,
+     "action": "slash",
+     "label": "RIPOSTE"
+    }
+   ]
+  },
+  {
+   "id": "e160",
+   "type": "rival",
+   "variant": 2,
+   "name": "The Crimson Rival",
+   "tStart": 208.7752,
+   "tEnd": 217.0148,
+   "beatStart": 383.8,
+   "beatEnd": 398.9,
+   "exchanges": [
+    {
+     "t": 209.4324,
+     "beat": 385.0,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 209.7052,
+     "beat": 385.5,
+     "action": "slash",
+     "label": "RIPOSTE"
+    },
+    {
+     "t": 210.8082,
+     "beat": 387.5,
+     "action": "jump",
+     "label": "LEAP"
+    },
+    {
+     "t": 211.8937,
+     "beat": 389.5,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 212.1607,
+     "beat": 390.0,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 212.4335,
+     "beat": 390.5,
+     "action": "slash",
+     "label": "RIPOSTE"
+    },
+    {
+     "t": 213.5249,
+     "beat": 392.5,
+     "action": "slide",
+     "label": "DUCK"
+    },
+    {
+     "t": 214.3434,
+     "beat": 394.0,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 214.6221,
+     "beat": 394.5,
+     "action": "slash",
+     "label": "RIPOSTE"
+    },
+    {
+     "t": 215.6843,
+     "beat": 396.5,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 216.2243,
+     "beat": 397.5,
+     "action": "slash",
+     "label": "STRIKE"
+    }
+   ]
+  },
+  {
+   "id": "e161",
+   "type": "shield",
+   "t": 217.6174,
+   "followUp": 217.9018,
+   "beat": 400.0,
+   "followBeat": 400.5
+  },
+  {
+   "id": "e162",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 218.4534,
+   "beat": 401.5,
+   "h": 230
+  },
+  {
+   "id": "e163",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 218.7204,
+   "beat": 402.0,
+   "h": 185
+  },
+  {
+   "id": "e164",
+   "type": "duelist",
+   "t": 219.2776,
+   "riposte": 219.5446,
+   "beat": 403.0,
+   "riposteBeat": 403.5
+  },
+  {
+   "id": "e165",
+   "type": "obstacle",
+   "kind": "spikes",
+   "t": 220.6186,
+   "beat": 405.5
+  },
+  {
+   "id": "e166",
+   "type": "obstacle",
+   "kind": "beam",
+   "t": 221.4255,
+   "beat": 407.0
+  },
+  {
+   "id": "e167",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 222.2439,
+   "beat": 408.5,
+   "h": 250
+  },
+  {
+   "id": "e168",
+   "type": "ranged",
+   "form": "ground",
+   "t": 222.5284,
+   "beat": 409.0
+  },
+  {
+   "id": "e169",
+   "type": "obstacle",
+   "kind": "gap",
+   "t": 223.6082,
+   "beat": 411.0,
+   "gap": 0.42
+  },
+  {
+   "id": "e170",
+   "type": "shield",
+   "t": 224.3919,
+   "followUp": 224.6647,
+   "beat": 412.5,
+   "followBeat": 413.0
+  },
+  {
+   "id": "e171",
+   "type": "ranged",
+   "form": "aerial",
+   "t": 225.2103,
+   "beat": 414.0,
+   "h": 220,
+   "sky": true
+  },
+  {
+   "id": "e172",
+   "type": "rival",
+   "variant": 3,
+   "name": "The Crimson Rival",
+   "tStart": 241.0812,
+   "tEnd": 245.1261,
+   "beatStart": 443.6,
+   "beatEnd": 451.2,
+   "exchanges": [
+    {
+     "t": 242.3467,
+     "beat": 446.0,
+     "action": "parry",
+     "label": "PARRY"
+    },
+    {
+     "t": 243.3916,
+     "beat": 448.0,
+     "action": "slash",
+     "label": "FINAL FLASH",
+     "final": true
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "generator": "scripts/build_beatmap.py",
+  "beatGrid": "public/musical_analysis.json (tracked beat grid, beats 0-452)",
+  "requiredActions": 226,
+  "bonusRipostes": 26,
+  "ringCount": 409,
+  "eventCount": 172,
+  "finalBlow": {
+   "t": 243.3916,
+   "beat": 448.0
+  },
+  "victoryTime": 245.5733
+ }
+}

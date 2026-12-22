@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0912" />
+    <meta name="description" content="Flash of the Blade — Forged in Ember. A hand-drawn rhythm-action auto-runner choreographed to Iron Maiden's Flash of the Blade (2015 Remaster)." />
+    <link rel="icon" type="image/png" href="./ui/favicon.png" />
+    <title>Flash of the Blade — Forged in Ember</title>
+  </head>
+  <body>
+    <div id="stage-wrap">
+      <div id="stage" aria-label="Flash of the Blade — Forged in Ember">
+        <canvas id="game" width="1280" height="720"></canvas>
+        <div id="grain" aria-hidden="true"></div>
+
+        <div id="overlay">
+          <!-- ============================ LOADING ============================ -->
+          <section id="screen-loading" class="screen screen-center" aria-live="polite">
+            <div class="loader-ornament" aria-hidden="true"></div>
+            <div class="loader">
+              <div class="kicker">Iron Maiden · Powerslave · 2015 Remaster</div>
+              <h1 class="loader-title">Flash <em>of the</em> Blade</h1>
+              <div class="loader-sub">Forged in Ember</div>
+              <div class="loader-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="loading-bar">
+                <div id="loading-fill"></div>
+              </div>
+              <div class="loader-row">
+                <span id="loading-status">Kindling the forges…</span>
+                <span id="loading-pct">0%</span>
+              </div>
+              <p class="loader-quote">“One man and his honour, forged in the flash of the blade.”</p>
+            </div>
+          </section>
+
+          <!-- ============================ TITLE ============================ -->
+          <section id="screen-title" class="screen hidden">
+            <div class="title-scrim" aria-hidden="true"></div>
+            <div class="title-left">
+              <div class="title-kicker"><span>Iron Maiden</span> · Powerslave · 2015 Remaster</div>
+              <h1 class="game-title" aria-label="Flash of the Blade">
+                <span class="t-flash">Flash</span>
+                <span class="t-of">of the</span>
+                <span class="t-blade">Blade</span>
+              </h1>
+              <div class="game-subtitle"><span>Forged in Ember</span></div>
+              <p class="game-blurb">
+                A swordsman’s rhythm duel through fourteen chapters of flame, steel and storm.
+                Every blow, parry and leap is locked to the track — from the wooden sword at dawn to the final flash.
+              </p>
+              <div class="title-actions">
+                <button id="btn-start" class="btn btn-primary btn-large" type="button">
+                  <span class="btn-glyph" aria-hidden="true">✦</span> Begin the Run <kbd>Enter</kbd>
+                </button>
+                <div class="title-best" id="title-best" hidden></div>
+              </div>
+            </div>
+
+            <div class="title-right">
+              <div class="panel panel-controls">
+                <h2 class="panel-title">How to Fight</h2>
+                <div class="controls-grid">
+                  <div class="ctrl"><span class="ctrl-name">Jump</span><span class="keys"><kbd>W</kbd><kbd>↑</kbd><kbd>Space</kbd></span></div>
+                  <div class="ctrl"><span class="ctrl-name">Slash</span><span class="keys"><kbd>J</kbd><kbd>Z</kbd></span></div>
+                  <div class="ctrl"><span class="ctrl-name">Hurl</span><span class="keys"><kbd>K</kbd><kbd>X</kbd></span></div>
+                  <div class="ctrl"><span class="ctrl-name">Parry</span><span class="keys"><kbd>L</kbd><kbd>C</kbd></span></div>
+                  <div class="ctrl"><span class="ctrl-name">Slide</span><span class="keys"><kbd>S</kbd><kbd>↓</kbd></span></div>
+                  <div class="ctrl"><span class="ctrl-name">Pause</span><span class="keys"><kbd>P</kbd><kbd>Esc</kbd></span></div>
+                  <div class="ctrl"><span class="ctrl-name">Restart</span><span class="keys"><kbd>R</kbd></span></div>
+                </div>
+                <p class="panel-note">Strike, parry and leap as each foe reaches the silver mark on the ground. Red means steel, gold means embers.</p>
+              </div>
+
+              <div class="panel panel-sound">
+                <h2 class="panel-title">Sound &amp; Calibration</h2>
+                <div class="audio-settings">
+                  <label class="slider-row">
+                    <span class="slider-label">Music</span>
+                    <input type="range" min="0" max="100" step="1" value="80" data-setting="music" aria-label="Music volume" />
+                    <output data-display="music">80</output>
+                  </label>
+                  <label class="slider-row">
+                    <span class="slider-label">Blade &amp; World</span>
+                    <input type="range" min="0" max="100" step="1" value="85" data-setting="sfx" aria-label="Sound effects volume" />
+                    <output data-display="sfx">85</output>
+                  </label>
+                  <label class="slider-row">
+                    <span class="slider-label">Audio Offset</span>
+                    <input type="range" min="-150" max="150" step="5" value="0" data-setting="offset" aria-label="Audio offset in milliseconds" />
+                    <output data-display="offset">0 ms</output>
+                  </label>
+                  <p class="slider-hint">Positive offset moves judgement earlier against a delayed output (e.g. Bluetooth).</p>
+                </div>
+              </div>
+            </div>
+            <div class="title-footer">A fan-made, non-commercial rhythm tribute · Song © Iron Maiden / Parlophone · All sound effects are CC0 recordings</div>
+          </section>
+
+          <!-- ============================ PAUSE ============================ -->
+          <section id="screen-pause" class="screen screen-center hidden" role="dialog" aria-modal="true" aria-labelledby="pause-title">
+            <div class="modal pause-panel">
+              <div class="kicker">The world holds its breath</div>
+              <h2 class="modal-title" id="pause-title">Paused</h2>
+              <div class="pause-section" id="pause-section">I · The Wooden Sword</div>
+              <div class="modal-actions">
+                <button id="btn-resume" class="btn btn-primary" type="button">Resume <kbd>P</kbd></button>
+                <button id="btn-pause-restart" class="btn" type="button">Restart <kbd>R</kbd></button>
+                <button id="btn-pause-title" class="btn" type="button">Return to Title</button>
+              </div>
+              <div class="audio-settings audio-settings--pause">
+                <label class="slider-row">
+                  <span class="slider-label">Music</span>
+                  <input type="range" min="0" max="100" step="1" value="80" data-setting="music" aria-label="Music volume" />
+                  <output data-display="music">80</output>
+                </label>
+                <label class="slider-row">
+                  <span class="slider-label">Blade &amp; World</span>
+                  <input type="range" min="0" max="100" step="1" value="85" data-setting="sfx" aria-label="Sound effects volume" />
+                  <output data-display="sfx">85</output>
+                </label>
+                <label class="slider-row">
+                  <span class="slider-label">Audio Offset</span>
+                  <input type="range" min="-150" max="150" step="5" value="0" data-setting="offset" aria-label="Audio offset in milliseconds" />
+                  <output data-display="offset">0 ms</output>
+                </label>
+              </div>
+              <div class="pause-keys"><kbd>W</kbd>/<kbd>↑</kbd> Jump · <kbd>J</kbd> Slash · <kbd>K</kbd> Hurl · <kbd>L</kbd> Parry · <kbd>S</kbd>/<kbd>↓</kbd> Slide</div>
+            </div>
+          </section>
+
+          <!-- ============================ DEATH ============================ -->
+          <section id="screen-death" class="screen screen-center hidden" role="dialog" aria-modal="true" aria-labelledby="death-title">
+            <div class="modal death-panel">
+              <div class="kicker">The embers dim</div>
+              <h2 class="modal-title death-title" id="death-title">Fallen</h2>
+              <p class="death-line">
+                The blade slips from your hand at <strong id="death-progress">0%</strong>
+                <span class="death-dash">—</span> <em id="death-section">I · The Wooden Sword</em>
+              </p>
+              <div class="death-stats">
+                <div><span>Score</span><b id="death-score">0</b></div>
+                <div><span>Max Combo</span><b id="death-combo">0</b></div>
+              </div>
+              <div class="modal-actions">
+                <button id="btn-retry" class="btn btn-primary" type="button">Rise Again <kbd>R</kbd></button>
+                <button id="btn-death-title" class="btn" type="button">Return to Title</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============================ RESULTS ============================ -->
+          <section id="screen-results" class="screen screen-center hidden" role="dialog" aria-modal="true" aria-labelledby="results-title">
+            <div class="modal results-panel">
+              <div class="results-head">
+                <div class="kicker">The storm exhales</div>
+                <h2 class="modal-title" id="results-title">The Blade Flashes True</h2>
+              </div>
+              <div class="results-body">
+                <div class="rank-seal" id="rank-seal">
+                  <div class="rank-ornament" aria-hidden="true"></div>
+                  <div class="rank-letter" id="res-rank">S</div>
+                  <div class="rank-caption">Rank</div>
+                  <div class="rank-title" id="res-rank-title">Flawless Legend</div>
+                </div>
+                <div class="results-right">
+                  <div class="results-grid">
+                    <div class="stat stat-wide">
+                      <span>Score</span>
+                      <b id="res-score">0</b>
+                    </div>
+                    <div class="stat">
+                      <span>Accuracy</span>
+                      <b id="res-acc">0%</b>
+                    </div>
+                    <div class="stat">
+                      <span>Max Combo</span>
+                      <b id="res-combo">0</b>
+                    </div>
+                    <div class="stat">
+                      <span>Remaining Vitality</span>
+                      <b id="res-hp">4 / 4</b>
+                      <div class="hp-mini" id="res-hp-pips" aria-hidden="true"></div>
+                    </div>
+                    <div class="stat">
+                      <span>Ripostes</span>
+                      <b id="res-riposte">0</b>
+                    </div>
+                    <div class="stat">
+                      <span>Ember Rings</span>
+                      <b id="res-rings">0</b>
+                    </div>
+                  </div>
+                  <div class="judge-row">
+                    <div class="judge judge-perfect"><b id="res-perfect">0</b><span>Perfect</span></div>
+                    <div class="judge judge-good"><b id="res-good">0</b><span>Good</span></div>
+                    <div class="judge judge-miss"><b id="res-miss">0</b><span>Miss</span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="modal-actions">
+                <button id="btn-replay" class="btn btn-primary" type="button">Replay <kbd>R</kbd></button>
+                <button id="btn-results-title" class="btn" type="button">Return to Title</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

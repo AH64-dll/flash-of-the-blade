@@ -1,0 +1,55 @@
+BEATMAP REPORT — 226 required actions, 26 bonus ripostes, 409 rings, 172 entities
+
+section                    range     beats events  req  rds
+prologue            0.00-  17.37 b  0- 32      2    2   25
+gathering          17.37-  34.46 b 32- 63     10   10   31
+verse1             34.46-  51.55 b 63- 95     15   15   31
+chorus1            51.55-  69.82 b 95-128     18   22   25
+training           69.82-  86.39 b128-159     17   19   22
+verse2             86.39- 104.06 b159-192     18   21   25
+chorus2           104.06- 121.20 b192-223     18   22   24
+hall              121.20- 137.10 b223-252     18   19   17
+solo1             137.10- 156.70 b252-288     21   24   22
+solo2             156.70- 174.54 b288-320     18   20   34
+bridge            174.54- 190.53 b320-350      2    2   47
+final1            190.53- 208.33 b350-383      2   24   29
+final2            208.33- 225.74 b383-415     12   24   28
+coda              225.74- 245.57 b415-452      1    2   49
+
+Type counts:
+  duelist          26
+  melee            27
+  obstacle:beam    24
+  obstacle:flame   12
+  obstacle:gap     4
+  obstacle:spikes  18
+  ranged           37
+  rival            3
+  shield           21
+
+WARNINGS (0):
+
+NOTES:
+  note tight 0.467s : e011/riposte(slash) 32.86 vs e012/root(jump) 33.32
+  note tight 0.461s : e017/riposte(slash) 39.78 vs e018/root(jump) 40.24
+  note tight 0.461s : e020/root(slash) 42.70 vs e021/root(jump) 43.16
+  note tight 0.473s : e030/followup(slash) 54.59 vs e031/root(jump) 55.06
+  note tight 0.473s : e034/root(slash) 58.48 vs e035/root(jump) 58.95
+  note tight 0.461s : e039/root(slash) 63.51 vs e040/root(jump) 63.97
+  note tight 0.496s : e044/root(slash) 68.44 vs e045/root(jump) 68.94
+  note tight 0.473s : e051/followup(slash) 76.28 vs e052/root(jump) 76.75
+  note tight 0.467s : e057/root(throw) 81.61 vs e058/root(jump) 82.07
+  note tight 0.444s : e061/root(slash) 85.07 vs e062/root(jump) 85.52
+  note tight 0.467s : e063/root(slash) 87.17 vs e064/root(jump) 87.64
+  note tight 0.479s : e068/followup(slash) 91.99 vs e069/root(jump) 92.47
+  note tight 0.467s : e074/followup(slash) 97.59 vs e075/root(jump) 98.06
+  note tight 0.449s : e077/riposte(slash) 100.58 vs e078/root(jump) 101.03
+  note tight 0.484s : e082/riposte(slash) 106.27 vs e083/root(jump) 106.75
+  note tight 0.478s : e086/followup(slash) 110.13 vs e087/root(jump) 110.61
+  note tight 0.496s : e090/riposte(slash) 113.50 vs e091/root(jump) 113.99
+  note tight 0.478s : e095/riposte(slash) 117.90 vs e096/root(jump) 118.38
+  note tight 0.478s : e115/root(throw) 135.48 vs e116/root(jump) 135.96
+  note tight 0.490s : e127/riposte(slash) 147.38 vs e128/root(jump) 147.87
+  note tight 0.473s : e138/root(throw) 157.52 vs e139/root(jump) 158.00
+  note tight 0.473s : e144/root(throw) 163.89 vs e145/root(jump) 164.36
+  note tight 0.484s : e150/root(throw) 168.33 vs e151/root(jump) 168.82

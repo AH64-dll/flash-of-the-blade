@@ -1,0 +1,16 @@
+{
+  "name": "flash-of-the-blade-forged-in-ember",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A hand-drawn rhythm-action auto-runner choreographed to Iron Maiden's Flash of the Blade (2015 Remaster).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~5.6.3",
+    "vite": "^6.0.7"
+  }
+}

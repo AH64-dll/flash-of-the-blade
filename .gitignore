@@ -1,0 +1,32 @@
+# dependencies & build output
+node_modules/
+dist/
+*.local
+
+# raw analysis inputs (large / third-party downloads; regenerate with scripts/)
+analysis/source.wav
+analysis/source.webm
+analysis/source.info.json
+analysis/models/
+analysis/fs_raw/
+analysis/kenney/
+analysis/oga_rpg/
+analysis/oga_100/
+analysis/oga_100.html
+analysis/oga_rpg.html
+analysis/fs_search.html
+analysis/fs_364530.html
+analysis/fs_search_results.json
+analysis/stems/
+analysis/shots/
+analysis/*.zip
+analysis/*.log
+analysis/ytdlp_meta.json
+analysis/explore.txt
+analysis/beatmap_raw.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

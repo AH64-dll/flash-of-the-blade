@@ -1,0 +1,170 @@
+{
+ "armor_crash.wav": {
+  "duration": 1.15,
+  "bytes": 110478
+ },
+ "blade_wave.wav": {
+  "duration": 0.32,
+  "bytes": 30798
+ },
+ "chime_1.wav": {
+  "duration": 1.05,
+  "bytes": 100878
+ },
+ "coin_1.wav": {
+  "duration": 0.166,
+  "bytes": 16050
+ },
+ "coin_2.wav": {
+  "duration": 0.3,
+  "bytes": 28878
+ },
+ "dagger_hit.wav": {
+  "duration": 0.46,
+  "bytes": 44238
+ },
+ "dash_1.wav": {
+  "duration": 0.167,
+  "bytes": 16068
+ },
+ "death.wav": {
+  "duration": 1.42,
+  "bytes": 136398
+ },
+ "dodge_1.wav": {
+  "duration": 0.33,
+  "bytes": 31758
+ },
+ "enemy_die.wav": {
+  "duration": 0.42,
+  "bytes": 40398
+ },
+ "enemy_hit_1.wav": {
+  "duration": 0.34,
+  "bytes": 32718
+ },
+ "enemy_hit_2.wav": {
+  "duration": 0.34,
+  "bytes": 32718
+ },
+ "gem_1.wav": {
+  "duration": 1.15,
+  "bytes": 110478
+ },
+ "hurt_1.wav": {
+  "duration": 0.38,
+  "bytes": 36558
+ },
+ "hurt_2.wav": {
+  "duration": 0.42,
+  "bytes": 40398
+ },
+ "hurt_3.wav": {
+  "duration": 0.42,
+  "bytes": 40398
+ },
+ "item_get.wav": {
+  "duration": 1.1,
+  "bytes": 105678
+ },
+ "jump_1.wav": {
+  "duration": 0.31,
+  "bytes": 29838
+ },
+ "jump_2.wav": {
+  "duration": 0.32,
+  "bytes": 30798
+ },
+ "land_1.wav": {
+  "duration": 0.24,
+  "bytes": 23154
+ },
+ "land_2.wav": {
+  "duration": 0.115,
+  "bytes": 11128
+ },
+ "parry_1.wav": {
+  "duration": 0.62,
+  "bytes": 59598
+ },
+ "parry_2.wav": {
+  "duration": 0.78,
+  "bytes": 74958
+ },
+ "parry_3.wav": {
+  "duration": 0.5,
+  "bytes": 48078
+ },
+ "parry_4.wav": {
+  "duration": 0.54,
+  "bytes": 51918
+ },
+ "shield_break.wav": {
+  "duration": 0.82,
+  "bytes": 78798
+ },
+ "shield_hit.wav": {
+  "duration": 0.52,
+  "bytes": 49998
+ },
+ "slash_1.wav": {
+  "duration": 0.36,
+  "bytes": 34638
+ },
+ "slash_2.wav": {
+  "duration": 0.4,
+  "bytes": 38478
+ },
+ "slash_3.wav": {
+  "duration": 0.37,
+  "bytes": 35598
+ },
+ "slash_heavy.wav": {
+  "duration": 0.74,
+  "bytes": 71118
+ },
+ "slide_1.wav": {
+  "duration": 0.6,
+  "bytes": 57678
+ },
+ "throw_1.wav": {
+  "duration": 0.41,
+  "bytes": 39438
+ },
+ "throw_2.wav": {
+  "duration": 0.5,
+  "bytes": 48078
+ },
+ "ui_back.wav": {
+  "duration": 0.061,
+  "bytes": 5932
+ },
+ "ui_click.wav": {
+  "duration": 0.097,
+  "bytes": 9402
+ },
+ "ui_confirm.wav": {
+  "duration": 0.29,
+  "bytes": 27904
+ },
+ "ui_pluck.wav": {
+  "duration": 0.338,
+  "bytes": 32546
+ },
+ "ui_tick.wav": {
+  "duration": 0.04,
+  "bytes": 3956
+ },
+ "unsheathe.wav": {
+  "duration": 0.446,
+  "bytes": 42878
+ },
+ "victory.wav": {
+  "duration": 2.6,
+  "bytes": 249678
+ },
+ "whoosh_1.wav": {
+  "duration": 0.27,
+  "bytes": 25998
+ }
+}
