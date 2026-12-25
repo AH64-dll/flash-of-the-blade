@@ -8,7 +8,7 @@ Follow the swordsman from his childhood valley to the gates of a burning fortres
 
 ## First run
 
-Choose **Start Run** to play with recorded beat cues and combat sounds. To play along to Iron Maiden’s *Flash of the Blade (2015 Remaster)*, choose **Load song** and select your own audio file. The game checks its duration and dynamics in the browser and compensates for small differences in leading silence. The file stays in memory for this tab. The Pages build excludes the commercial recording.
+Choose **Start Run** to play with recorded beat cues and combat sounds. To play along to Iron Maiden’s *Flash of the Blade (2015 Remaster)*, choose **Load song** and select your own audio file. The game checks its duration and dynamics in the browser and compensates for small differences in leading silence. Check **Remember this song on this device** before choosing the file to save a copy in browser storage. It then loads automatically on this browser. **Song ready → Forget saved song** removes the saved copy. Leaving the box clear uses the selected file for the current session only. Private browsing, clearing site data or low disk space may prevent a saved song from being retained. The Pages build excludes the commercial recording.
 
 Watch the **diamond beneath your feet**. Press the indicated key when its marker reaches the diamond. Dotted markers are optional. A jump marker indicates takeoff, so you cross the hazard in midair. Try **Chapters** to rehearse from any of the 14 chapters without dying or changing your best score. Rehearsing the duel gives you three of each seal.
 
@@ -61,10 +61,13 @@ Open the address printed by Vite. Use `npm run dev` for development and `npm run
 The test suite checks every route combination for timing and dependency errors, simulates four complete routes, and checks failure and judgement boundaries. To test the compiled build in Chromium, keep the preview server running on port 4173 and use a second shell.
 
 ```sh
-python -m pip install playwright
+python -m pip install playwright numpy
 python -m playwright install chromium
 python scripts/verify_remake.py
 python scripts/verify_remake.py --full
+python scripts/verify_library.py
 ```
 
 The full test sends timed keyboard events through the browser for the entire stage. It uses practice cues. It does not establish synchronization with a particular local recording.
+
+The library test uses an independent test recording made from the game’s existing effects. It checks the alignment of a known 360 ms delay, the live analyser, pause and restart, seeking, and optional local storage. It also checks that an invalid replacement leaves the saved file usable and that removing it persists after reload.

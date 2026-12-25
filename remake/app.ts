@@ -4,6 +4,7 @@ import './menu.css';
 import { Run, clock } from './game';
 import { paint, loadArt } from './scene';
 import { Sound } from './sound';
+import { recording } from './library';
 import type { Action, Analysis, Chart, Settings } from './types';
 
 type Phase = 'loading' | 'title' | 'playing' | 'paused' | 'death' | 'victory';
@@ -183,6 +184,107 @@ function frame() {
     }
   }
 }
+const remember = el<HTMLInputElement>('remember-song');
+const status = el('file-status');
+const storageNote = el('storage-note');
+let saved = false;
+let playingSaved = false;
+function showSong() {
+  el('mode').textContent = sound.hasSong ? 'Song loaded' : 'Practice cues';
+  el('track-button').querySelector('span')!.textContent = sound.hasSong ? 'Song ready' : 'Load song';
+  el('forget-song').hidden = !saved;
+  el('restore-song').hidden = !saved || playingSaved;
+  storageNote.textContent = saved
+    ? 'Saved in this browser. Check the box to replace the saved copy.'
+    : 'Save a local copy to load automatically next time.';
+  remember.checked = false;
+}
+function loadingSong(active: boolean) {
+  busy = active;
+  modal
+    .querySelectorAll<HTMLButtonElement>('#music-pane button, #music-pane input, #close-dialog')
+    .forEach((b) => (b.disabled = active));
+}
+async function restoreSong() {
+  loadingSong(true);
+  try {
+    const song = await recording();
+    saved = !!song;
+    if (song) {
+      if (phase === 'loading') el('load-info').textContent = 'Loading your saved song';
+      await sound.choose(song, data);
+      playingSaved = true;
+      status.textContent = 'Ready to play · Saved on this device';
+      if (modal.open) modal.close();
+    } else if (modal.open) status.textContent = 'No saved song found in this browser.';
+  } catch {
+    status.textContent = saved
+      ? 'Could not read the saved copy. Choose the file again.'
+      : 'Local storage unavailable. You can still choose a file for this session.';
+  } finally {
+    showSong();
+    loadingSong(false);
+  }
+}
+function bindSoundtrack() {
+  const file = el<HTMLInputElement>('song-file');
+  el('browse').onclick = () => file.click();
+  el('restore-song').onclick = () => void restoreSong();
+  el('practice').onclick = () => {
+    sound.clear();
+    playingSaved = false;
+    status.textContent = '';
+    showSong();
+    modal.close();
+  };
+  el('forget-song').onclick = async () => {
+    loadingSong(true);
+    try {
+      await recording(null);
+      saved = false;
+      if (playingSaved) sound.clear();
+      playingSaved = false;
+      showSong();
+      status.textContent = 'The saved copy was removed from this browser.';
+    } catch {
+      status.textContent =
+        'Removal failed. Clear this site’s data in your browser to remove the saved copy.';
+    } finally {
+      loadingSong(false);
+    }
+  };
+  file.onchange = async () => {
+    const input = file.files?.[0];
+    if (!input || busy) return;
+    loadingSong(true);
+    file.value = '';
+    status.textContent = 'Decoding and checking the beat alignment…';
+    try {
+      await sound.choose(input, data);
+      playingSaved = false;
+      status.textContent = 'Ready to play · ' + input.name;
+      if (remember.checked) {
+        try {
+          status.textContent = 'Saving to this browser…';
+          await recording(new Blob([await input.arrayBuffer()], { type: input.type }));
+          saved = playingSaved = true;
+          status.textContent = 'Ready to play · Saved on this device';
+        } catch {
+          showSong();
+          status.textContent = 'Ready for this session. The browser could not save this file.';
+          return;
+        }
+      }
+      showSong();
+      modal.close();
+    } catch (e) {
+      status.textContent =
+        e instanceof DOMException ? 'Unable to read this file. Try MP3 or WAV.' : (e as Error).message;
+    } finally {
+      loadingSong(false);
+    }
+  };
+}
 function bind() {
   el('pause-settings').append(document.querySelector('.audio-settings')!.cloneNode(true));
   try {
@@ -241,7 +343,11 @@ function bind() {
     sound.play('ui_back', 0.4);
     (document.activeElement as HTMLElement)?.blur();
   };
+  modal.oncancel = (e) => {
+    if (busy) e.preventDefault();
+  };
   modal.onclick = (e) => {
+    if (busy) return;
     if (e.target === modal) {
       const b = modal.getBoundingClientRect();
       if (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom)
@@ -264,36 +370,7 @@ function bind() {
       modal.showModal();
     };
   });
-  const file = el<HTMLInputElement>('song-file');
-  el('browse').onclick = () => file.click();
-  const songLabel = el('track-button').querySelector('span')!;
-  el('practice').onclick = () => {
-    if (busy) return;
-    sound.clear();
-    el('mode').textContent = 'Practice cues';
-    songLabel.textContent = 'Load song';
-    el('file-status').textContent = '';
-    modal.close();
-  };
-  file.onchange = async () => {
-    const input = file.files?.[0];
-    if (!input || busy) return;
-    busy = true;
-    file.value = '';
-    el('file-status').textContent = 'Decoding and checking the beat alignment…';
-    try {
-      await sound.choose(input, data);
-      songLabel.textContent = 'Song ready';
-      el('mode').textContent = 'Song loaded';
-      el('file-status').textContent = 'Ready to play · ' + input.name;
-      modal.close();
-    } catch (e) {
-      el('file-status').textContent =
-        e instanceof DOMException ? 'Unable to read this file. Try MP3 or WAV.' : (e as Error).message;
-    } finally {
-      busy = false;
-    }
-  };
+  bindSoundtrack();
   document.onkeydown = (e) => {
     if (modal.open || phase === 'loading' || e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.repeat) {
@@ -382,6 +459,7 @@ async function boot() {
       ? document.querySelector<HTMLImageElement>('h1 img')!.decode()
       : undefined,
   ]);
+  await restoreSong();
   chart.chapters.forEach((chapter, i) => {
     const button = document.createElement('button');
     button.innerHTML =

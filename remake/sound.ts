@@ -57,7 +57,7 @@ export class Sound {
     };
     await Promise.all(Array.from({ length: 6 }, worker));
   }
-  async choose(file: File, data: Analysis) {
+  async choose(file: Blob, data: Analysis) {
     if (file.size > 140 * 1024 ** 2) throw new Error('Choose an audio file smaller than 140 MB.');
     const buffer = await this.ctx.decodeAudioData(await file.arrayBuffer());
     const match = measureAlignment(buffer, data);

@@ -79,11 +79,17 @@
         </section>
         <section id="music-pane">
           <strong>Iron Maiden · Flash of the Blade</strong>
-          <p>Choose your copy of the 2015 remaster (4:05). The game checks its timing on this device. Your file stays in this tab.</p>
+          <p>Choose your copy of the 2015 remaster (4:05). The game checks its timing on this device. Your audio stays in this browser.</p>
+          <label id="storage-option"><input type="checkbox" id="remember-song" />Remember this song on this device</label>
+          <p id="storage-note">Save a local copy to load automatically next time.</p>
           <input type="file" hidden id="song-file" accept="audio/*,.flac,.wav,.mp3,.m4a,.ogg"/>
           <button class="small-button" id="browse"><svg><use href="#upload"/></svg>Choose audio file</button>
           <p id="file-status" role="status"></p>
-          <button id="practice" class="link-button">Use practice cues instead</button>
+          <div class="song-options">
+            <button id="practice" class="link-button">Use practice cues</button>
+            <button id="restore-song" class="link-button" hidden>Play saved song</button>
+            <button id="forget-song" class="link-button" hidden>Forget saved song</button>
+          </div>
         </section>
       </dialog>
     </section>
