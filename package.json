@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "A branching sword-fighting rhythm game with local recording support.",
+  "description": "Soundtrack edition of the branching sword-fighting rhythm game.",
   "scripts": {
     "dev": "vite",
     "build": "node scripts/score.mjs && tsc --noEmit && vite build && node scripts/site.mjs",

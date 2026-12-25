@@ -19,7 +19,6 @@
         <symbol id="swords" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M2 1l6 2 16 18-3 3L3 7zm28 0l-6 2-7 8 3 4 9-8zM11 17l-4 4 4 4 4-5z"/><path stroke-width="2.8" d="M17 25l8-8m-18 0 8 8m7-3 7 7M10 22l-7 7"/><path stroke-width="4" d="M29 28l-1 1M4 29l-1-1"/></symbol>
         <symbol id="sliders" viewBox="0 0 24 24"><path d="M2 6h4m5 0h11M2 12h11m5 0h4M2 18h5m5 0h10"/><circle cx="8" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="9" cy="18" r="2"/></symbol>
         <symbol id="keys" viewBox="0 0 26 22"><rect x="1.5" y="3.5" width="23" height="15" rx="2"/><path d="M5 7.5h.5m3.5 0h.5m3.5 0h.5m3.5 0h.5m3.5 0h.5M5 11h.5m3.5 0h.5m3.5 0h.5m3.5 0h.5m3.5 0h.5M9 14.5h8"/></symbol>
-        <symbol id="upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></symbol>
         <symbol id="book" viewBox="0 0 24 24"><path d="M2 5Q7 3 12 6Q17 3 22 5V20Q17 18 12 21Q7 18 2 20Z M12 6V21"/></symbol>
         <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
         <symbol id="waves" viewBox="0 0 40 36"><path stroke-width="2.5" d="M2 16v4m5-10v16m5-23v30m5-21v12m5-17v22m5-27v32m5-24v16m5-11v6"/></symbol>
@@ -45,9 +44,9 @@
       <div class="soundtrack">
         <svg><use href="#waves"/></svg>
         <div><strong>Iron Maiden</strong><span>Flash of the Blade <em> · 2015 Remaster</em></span></div>
-        <button data-open="music" id="track-button"><svg><use href="#upload"/></svg><span>Load song</span></button>
+        <button id="track-button" aria-pressed="true" title="Switch to practice cues" aria-label="Switch to practice cues"><svg><use href="#sound"/></svg><span>Music on</span></button>
       </div>
-      <div class="stage-meta"><span id="mode">Practice cues</span><i></i>04:05</div>
+      <div class="stage-meta"><span>14 chapters</span><i></i>04:05</div>
       <dialog id="options" aria-labelledby="options-title">
         <button id="close-dialog" title="Back" aria-label="Close"><svg><use href="#cross"/></svg></button>
         <h2 id="options-title"></h2>
@@ -76,20 +75,6 @@
           </div>
           <p>Increase the offset if you hear the beat after the marker arrives. Decrease it if you hear the beat first.</p>
           <button class="small-button" id="reset-settings">Restore defaults</button>
-        </section>
-        <section id="music-pane">
-          <strong>Iron Maiden · Flash of the Blade</strong>
-          <p>Choose your copy of the 2015 remaster (4:05). The game checks its timing on this device. Your audio stays in this browser.</p>
-          <label id="storage-option"><input type="checkbox" id="remember-song" />Remember this song on this device</label>
-          <p id="storage-note">Save a local copy to load automatically next time.</p>
-          <input type="file" hidden id="song-file" accept="audio/*,.flac,.wav,.mp3,.m4a,.ogg"/>
-          <button class="small-button" id="browse"><svg><use href="#upload"/></svg>Choose audio file</button>
-          <p id="file-status" role="status"></p>
-          <div class="song-options">
-            <button id="practice" class="link-button">Use practice cues</button>
-            <button id="restore-song" class="link-button" hidden>Play saved song</button>
-            <button id="forget-song" class="link-button" hidden>Forget saved song</button>
-          </div>
         </section>
       </dialog>
     </section>

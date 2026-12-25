@@ -545,36 +545,8 @@
     font-size: 12px;
   }
 }
-#storage-option {
-  display: flex;
-  align-items: center;
-  gap: 0.5em;
-  color: #ffe6bd;
-  cursor: pointer;
+#screen-title #track-button[aria-pressed="true"] {
+  border-color:#d0a873a6;
+  color:#ffdeac;
 }
-#storage-option input {
-  width: 18px;
-  height: 18px;
-  margin: 0;
-  accent-color: #b62f1c;
-}
-#options #storage-note {
-  margin: 0.25em 0 1.35em 27px;
-  color: #c2a897;
-  font-size: 0.89em;
-}
-.song-options {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6em 1.2em;
-}
-#options #forget-song {
-  color: #eea07a;
-}
-#options #file-status {
-  overflow-wrap: anywhere;
-}
-#options button:disabled {
-  opacity: 0.55;
-  cursor: progress;
-}
+#screen-title #track-button[aria-pressed="true"] svg { color:#ff865d; }

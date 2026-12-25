@@ -8,7 +8,7 @@ Follow the swordsman from his childhood valley to the gates of a burning fortres
 
 ## First run
 
-Choose **Start Run** to play with recorded beat cues and combat sounds. To play along to Iron Maiden’s *Flash of the Blade (2015 Remaster)*, choose **Load song** and select your own audio file. The game checks its duration and dynamics in the browser and compensates for small differences in leading silence. Check **Remember this song on this device** before choosing the file to save a copy in browser storage. It then loads automatically on this browser. **Song ready → Forget saved song** removes the saved copy. Leaving the box clear uses the selected file for the current session only. Private browsing, clearing site data or low disk space may prevent a saved song from being retained. The Pages build excludes the commercial recording.
+Choose **Start Run** or press **Enter**. The supplied 2015 remaster of Iron Maiden’s *Flash of the Blade* is included and starts with the game. The **Music on** button switches to optional practice cues. Select **Beat cues** to switch back to the song. The music setting resets to on when the page reloads.
 
 Watch the **diamond beneath your feet**. Press the indicated key when its marker reaches the diamond. Dotted markers are optional. A jump marker indicates takeoff, so you cross the hazard in midair. Try **Chapters** to rehearse from any of the 14 chapters without dying or changing your best score. Rehearsing the duel gives you three of each seal.
 
@@ -41,33 +41,32 @@ The remake uses the existing [timing analysis](public/musical_analysis.json) for
 
 * [Chart authoring](scripts/score.mjs) places phrases in beat coordinates. The compiler interpolates subdivisions between adjacent measurements and exports [the playable chart](public/score.json). Every branch reuses the same time slots. The first changed cue enters view after the decision has resolved.
 * [Run](remake/game.ts) owns one playthrough. A fork replaces future note slots in that run, and a successful trial adds a seal that persists across chapters. Retrying creates a clean run.
-* [Sound](remake/sound.ts) uses the Web Audio clock for input judgement, scrolling, effects and pause. The music bus feeds an FFT analyser. Practice mode follows the stored energy curve. See also [Coding to the Beat](https://www.gamedeveloper.com/audio/coding-to-the-beat---under-the-hood-of-a-rhythm-game-in-unity).
+* [Sound](remake/sound.ts) uses the Web Audio clock for input judgement, scrolling, effects and pause. The music bus feeds an FFT analyser. When beat cues are enabled, the visuals follow the stored energy curve. See also [Coding to the Beat](https://www.gamedeveloper.com/audio/coding-to-the-beat---under-the-hood-of-a-rhythm-game-in-unity).
 * [Rendering](remake/scene.ts) draws the background layers, terrain, sprites and effects. Impact holds of 29–45 ms affect combat visuals while the clock and timing lane advance.
-* The remake starts at [app.ts](remake/app.ts). It shares fonts, grain texture, the sound library and analysis with the earlier project. Earlier engine files, charts and verification reports in the repository are historical. The production build uses an [explicit list of public assets](scripts/site.mjs).
+* The remake starts at [app.ts](remake/app.ts). It shares fonts, grain texture, the sound library and analysis with the earlier project. The [Pages build](scripts/site.mjs) includes the supplied recording and sound effects.
 
 ## Build and verify
 
-Use Node 22 with npm.
+Use Node 22 with npm. Python 3 is needed for the optional offline build and browser tests. Pushes to `main` deploy the contents of `dist/` to GitHub Pages.
 
 ```sh
 npm ci
 npm test
 npm run build
+python scripts/standalone.py
+python scripts/verify_library.py
 npm run preview
 ```
 
-Open the address printed by Vite. Use `npm run dev` for development and `npm run chart` after editing phrases. Pages deploys the contents of `dist/` on pushes to main.
+Open the address printed by Vite. Use `npm run dev` for development and `npm run chart` after editing phrases. The standalone script produces `Flash-of-the-Blade-with-Music.html`. The HTML file contains the complete game and all audio and can run offline.
 
 The test suite checks every route combination for timing and dependency errors, simulates four complete routes, and checks failure and judgement boundaries. To test the compiled build in Chromium, keep the preview server running on port 4173 and use a second shell.
 
 ```sh
-python -m pip install playwright numpy
+python -m pip install playwright
 python -m playwright install chromium
 python scripts/verify_remake.py
 python scripts/verify_remake.py --full
-python scripts/verify_library.py
 ```
 
-The full test sends timed keyboard events through the browser for the entire stage. It uses practice cues. It does not establish synchronization with a particular local recording.
-
-The library test uses an independent test recording made from the game’s existing effects. It checks the alignment of a known 360 ms delay, the live analyser, pause and restart, seeking, and optional local storage. It also checks that an invalid replacement leaves the saved file usable and that removing it persists after reload.
+The full test sends timed keyboard events through the browser for the entire stage and samples the music analyser in each chapter.

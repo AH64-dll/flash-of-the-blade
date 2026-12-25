@@ -11,6 +11,7 @@ export class Sound {
   private spectrum = new Uint8Array(1024);
   private buffers = new Map<string, AudioBuffer>();
   private song?: AudioBuffer;
+  cuesOnly = false;
   private trim = 0;
   private voices = new Set<AudioBufferSourceNode>();
   private zero = 0;
@@ -57,20 +58,18 @@ export class Sound {
     };
     await Promise.all(Array.from({ length: 6 }, worker));
   }
-  async choose(file: Blob, data: Analysis) {
-    if (file.size > 140 * 1024 ** 2) throw new Error('Choose an audio file smaller than 140 MB.');
-    const buffer = await this.ctx.decodeAudioData(await file.arrayBuffer());
+  async loadSong(data: Analysis) {
+    const response = await fetch('./soundtrack/flash.mp3');
+    if (!response.ok) throw new Error('Could not load the included recording');
+    const buffer = await this.ctx.decodeAudioData(await response.arrayBuffer());
     const match = measureAlignment(buffer, data);
     this.song = buffer;
     this.trim = match.shift;
   }
-  clear() {
-    this.song = undefined;
-    this.trim = 0;
-  }
   mix(s: Settings) {
     this.delay = s.offset / 1000;
-    this.music.gain.setTargetAtTime((0.79 * s.music) / 100, this.ctx.currentTime, 0.01);
+    // This master peaks at +3.2 dBTP. Leave room for the sword and parry transients.
+    this.music.gain.setTargetAtTime((0.55 * s.music) / 100, this.ctx.currentTime, 0.01);
     this.effects.gain.setTargetAtTime((0.84 * s.sfx) / 100, this.ctx.currentTime, 0.01);
     this.master.gain.setTargetAtTime(this.muted ? 0 : 1, this.ctx.currentTime, 0.012);
   }
@@ -106,7 +105,7 @@ export class Sound {
     this.zero = launch - from;
     this.from = from;
     this.beat = 0;
-    if (this.song) {
+    if (this.song && !this.cuesOnly) {
       const v = this.source(this.song);
       v.connect(this.fft);
       v.start(launch + Math.max(0, -(from + this.trim)), Math.max(0, from + this.trim));
@@ -118,7 +117,7 @@ export class Sound {
     const beats = data.beatGrid.times;
     while (this.beat < beats.length && beats[this.beat] + this.zero < this.ctx.currentTime + 0.65) {
       const when = beats[this.beat++] + this.zero;
-      if (!this.song && beats[this.beat - 1] >= this.from && when >= this.ctx.currentTime)
+      if (this.cuesOnly && beats[this.beat - 1] >= this.from && when >= this.ctx.currentTime)
         this.play('ui_click', 0.4, when);
     }
     const t = Math.max(0, this.time),
@@ -137,12 +136,13 @@ export class Sound {
       }
       return sum / n / 255;
     };
-    if (this.song) this.fft.getByteFrequencyData(band);
+    const active = this.hasSong && !this.cuesOnly;
+    if (active) this.fft.getByteFrequencyData(band);
     return {
       pulse,
-      bass: this.song ? average(32, 160) : energy * pulse,
-      mid: this.song ? average(160, 1800) : energy,
-      high: this.song ? average(2000, 9600) : energy * pulse,
+      bass: active ? average(32, 160) : energy * pulse,
+      mid: active ? average(160, 1800) : energy,
+      high: active ? average(2000, 9600) : energy * pulse,
     };
   }
 }

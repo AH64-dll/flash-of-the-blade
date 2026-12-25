@@ -32,6 +32,10 @@ with sync_playwright() as pw:
     page.goto(args.url + "?verify", wait_until="domcontentloaded")
     phase("title")
     assert ev("blade.sound.decoded") == 42
+    assert ev("blade.sound.hasSong && !blade.sound.cuesOnly")
+    assert ev("Math.abs(blade.sound.song.duration-blade.chart.duration)<0.1 && Math.abs(blade.sound.trim)<0.03")
+    print("Audio",ev("[blade.sound.song.duration,blade.sound.trim,blade.sound.ctx.sampleRate]"))
+
     print(
         "Ready",
         args.url,
@@ -45,15 +49,11 @@ with sync_playwright() as pw:
         assert ev("blade.sound.delay") == 0.005
         page.click("#reset-settings")
         page.keyboard.press("Escape")
-        page.click("[data-open=music]")
-        page.set_input_files("#song-file", "public/sfx/ui_click.wav")
-        page.wait_for_function(
-            "document.querySelector('#file-status').textContent.includes('different length')"
-        )
-        page.keyboard.press("Escape")
-        page.wait_for_function(
-            "!document.querySelector('#options').open && document.activeElement.tagName!=='BUTTON'"
-        )
+        page.click("#track-button")
+        assert ev("blade.sound.cuesOnly")
+        page.click("#track-button")
+        assert not ev("blade.sound.cuesOnly")
+        page.locator("#track-button").blur()
         page.keyboard.press("Enter")
         phase("playing")
         page.keyboard.press("p")
@@ -155,6 +155,9 @@ with sync_playwright() as pw:
                 print("chapter", s, flush=True)
                 last = s[1]
                 page.wait_for_timeout(2350)
+                peak=ev("Math.max(...blade.sound.spectrum)")
+                print("Music analyser peak",peak,flush=True)
+                assert peak>0
                 snap("chapter-%02d" % (1 + last))
             page.wait_for_timeout(360)
         snap("results")

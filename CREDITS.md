@@ -4,7 +4,7 @@
 
 **Flash of the Blade (2015 Remaster)** by Iron Maiden, written by Bruce Dickinson for *Powerslave* (1984). [Reference](https://www.youtube.com/watch?v=Qx0s8OqgBIw) · [Album credits](https://en.wikipedia.org/wiki/Powerslave)
 
-This independent fan project uses the repository’s existing timing measurements. The Pages build contains recorded sound effects and accepts a local copy of the song chosen by the player. Rights to the music remain with the rights holders. Iron Maiden and their labels have no affiliation with this project.
+This independent fan project uses the repository’s existing timing measurements. The soundtrack edition includes the MP3 supplied by the project owner. Playback gain and timing are managed by Web Audio. The original recording is unchanged. Rights to the music remain with the rights holders. Iron Maiden and their labels have no affiliation with this project.
 
 ---
 
