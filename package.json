@@ -3,13 +3,16 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "A hand-drawn rhythm-action auto-runner choreographed to Iron Maiden's Flash of the Blade (2015 Remaster).",
+  "description": "A branching sword-fighting rhythm game with local recording support.",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "build": "node scripts/score.mjs && tsc --noEmit && vite build && node scripts/site.mjs",
+    "preview": "vite preview",
+    "chart": "node scripts/score.mjs",
+    "test": "node scripts/score.mjs && node scripts/check.mjs"
   },
   "devDependencies": {
+    "esbuild": "^0.25.12",
     "typescript": "~5.6.3",
     "vite": "^6.0.7"
   }

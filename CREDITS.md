@@ -1,20 +1,16 @@
 # Credits & Licences
 
-## Song
+## Song reference
 
-**"Flash of the Blade (2015 Remaster)" — Iron Maiden**  
-Album: *Powerslave* (1984) · Written by Steve Harris · © Iron Maiden LLP / Parlophone Records  
-Reference upload: <https://www.youtube.com/watch?v=Qx0s8OqgBIw>
+**Flash of the Blade (2015 Remaster)** by Iron Maiden, written by Bruce Dickinson for *Powerslave* (1984). [Reference](https://www.youtube.com/watch?v=Qx0s8OqgBIw) · [Album credits](https://en.wikipedia.org/wiki/Powerslave)
 
-The track is used unmodified apart from gain/format conversion for this **fan-made, non-commercial rhythm tribute**. All rights remain with the rights holders. This project is not affiliated with, sponsored by or endorsed by Iron Maiden, Parlophone or their affiliates.
-
-Audio file: `public/audio/flash-of-the-blade.mp3` — 245.573 s, 192 kbps MP3, encoded from the 48 kHz reference WAV with −2.8 dB gain (decoded peak ≈ −1.54 dB).
+This independent fan project uses the repository’s existing timing measurements. The Pages build contains recorded sound effects and accepts a local copy of the song chosen by the player. Rights to the music remain with the rights holders. Iron Maiden and their labels have no affiliation with this project.
 
 ---
 
 ## Sound effects
 
-Every sound effect is a **real recording** edited with ffmpeg (trim, fade, filter, layer, loudness-normalize). Nothing in `public/sfx/` was synthesized. Source previews were downloaded from the official pages below; all Freesound sounds used are marked **Creative Commons 0 (CC0)** on their pages (verified during download; metadata in `scripts/fetch_fs.py`).
+The remake reuses 42 sound effects from the project’s CC0 library. The source recordings were trimmed, faded, filtered, layered and normalized using FFmpeg. The in-game metronome plays a recorded interface click.
 
 ### Freesound (CC0)
 
@@ -76,8 +72,10 @@ Bundled locally from Google Fonts under the **SIL Open Font License 1.1**:
 - **Cormorant Garamond** (Christian Thalmann) — italic 500, 600
 - **Barlow Condensed** (Jeremy Tribby) — weights 500, 600, 700
 
-## Tools
+Font licence texts are bundled in [licenses](licenses/).
 
-- [Vite](https://vite.dev), [TypeScript](https://www.typescriptlang.org), Canvas 2D, Web Audio API
-- [librosa](https://librosa.org), [soundfile](https://github.com/bastibe/python-soundfile), [matplotlib](https://matplotlib.org), [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg](https://ffmpeg.org), [faster-whisper](https://github.com/SYSTRAN/faster-whisper), [Playwright](https://playwright.dev)
-- All artwork, animation and UI are original procedural Canvas 2D / CSS drawn for this project.
+## Artwork and tools
+
+The new title illustration, lettering, character and enemy sprite sheets, props and painted landscapes were created for this game using OpenAI image generation. The game animates the sprites and scenery with Canvas 2D. The interface uses HTML, CSS and SVG.
+
+The remake uses Vite, TypeScript, Web Audio, esbuild and Playwright. The timing dataset comes from the earlier project’s librosa analysis.

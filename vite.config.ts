@@ -6,6 +6,7 @@ export default defineConfig({
   server: { port: 5173, strictPort: false },
   preview: { port: 4173, strictPort: false },
   build: {
+    copyPublicDir: false,
     target: 'es2020',
     assetsInlineLimit: 0,
     chunkSizeWarningLimit: 1500,

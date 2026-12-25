@@ -3,209 +3,116 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0b0912" />
-    <meta name="description" content="Flash of the Blade — Forged in Ember. A hand-drawn rhythm-action auto-runner choreographed to Iron Maiden's Flash of the Blade (2015 Remaster)." />
+    <meta name="theme-color" content="#100d0c" />
+    <link rel="preload" href="./ui/fortress.webp" as="image" />
+    <meta name="description" content="Flash of the Blade — Forged in Ember. A sword-fighting rhythm game choreographed to Iron Maiden's Flash of the Blade (2015 Remaster)." />
     <link rel="icon" type="image/png" href="./ui/favicon.png" />
     <title>Flash of the Blade — Forged in Ember</title>
   </head>
   <body>
-    <div id="stage-wrap">
-      <div id="stage" aria-label="Flash of the Blade — Forged in Ember">
-        <canvas id="game" width="1280" height="720"></canvas>
-        <div id="grain" aria-hidden="true"></div>
-
-        <div id="overlay">
-          <!-- ============================ LOADING ============================ -->
-          <section id="screen-loading" class="screen screen-center" aria-live="polite">
-            <div class="loader-ornament" aria-hidden="true"></div>
-            <div class="loader">
-              <div class="kicker">Iron Maiden · Powerslave · 2015 Remaster</div>
-              <h1 class="loader-title">Flash <em>of the</em> Blade</h1>
-              <div class="loader-sub">Forged in Ember</div>
-              <div class="loader-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="loading-bar">
-                <div id="loading-fill"></div>
-              </div>
-              <div class="loader-row">
-                <span id="loading-status">Kindling the forges…</span>
-                <span id="loading-pct">0%</span>
-              </div>
-              <p class="loader-quote">“One man and his honour, forged in the flash of the blade.”</p>
-            </div>
-          </section>
-
-          <!-- ============================ TITLE ============================ -->
-          <section id="screen-title" class="screen hidden">
-            <div class="title-scrim" aria-hidden="true"></div>
-            <div class="title-left">
-              <div class="title-kicker"><span>Iron Maiden</span> · Powerslave · 2015 Remaster</div>
-              <h1 class="game-title" aria-label="Flash of the Blade">
-                <span class="t-flash">Flash</span>
-                <span class="t-of">of the</span>
-                <span class="t-blade">Blade</span>
-              </h1>
-              <div class="game-subtitle"><span>Forged in Ember</span></div>
-              <p class="game-blurb">
-                A swordsman’s rhythm duel through fourteen chapters of flame, steel and storm.
-                Every blow, parry and leap is locked to the track — from the wooden sword at dawn to the final flash.
-              </p>
-              <div class="title-actions">
-                <button id="btn-start" class="btn btn-primary btn-large" type="button">
-                  <span class="btn-glyph" aria-hidden="true">✦</span> Begin the Run <kbd>Enter</kbd>
-                </button>
-                <div class="title-best" id="title-best" hidden></div>
-              </div>
-            </div>
-
-            <div class="title-right">
-              <div class="panel panel-controls">
-                <h2 class="panel-title">How to Fight</h2>
-                <div class="controls-grid">
-                  <div class="ctrl"><span class="ctrl-name">Jump</span><span class="keys"><kbd>W</kbd><kbd>↑</kbd><kbd>Space</kbd></span></div>
-                  <div class="ctrl"><span class="ctrl-name">Slash</span><span class="keys"><kbd>J</kbd><kbd>Z</kbd></span></div>
-                  <div class="ctrl"><span class="ctrl-name">Hurl</span><span class="keys"><kbd>K</kbd><kbd>X</kbd></span></div>
-                  <div class="ctrl"><span class="ctrl-name">Parry</span><span class="keys"><kbd>L</kbd><kbd>C</kbd></span></div>
-                  <div class="ctrl"><span class="ctrl-name">Slide</span><span class="keys"><kbd>S</kbd><kbd>↓</kbd></span></div>
-                  <div class="ctrl"><span class="ctrl-name">Pause</span><span class="keys"><kbd>P</kbd><kbd>Esc</kbd></span></div>
-                  <div class="ctrl"><span class="ctrl-name">Restart</span><span class="keys"><kbd>R</kbd></span></div>
-                </div>
-                <p class="panel-note">Strike, parry and leap as each foe reaches the silver mark on the ground. Red means steel, gold means embers.</p>
-              </div>
-
-              <div class="panel panel-sound">
-                <h2 class="panel-title">Sound &amp; Calibration</h2>
-                <div class="audio-settings">
-                  <label class="slider-row">
-                    <span class="slider-label">Music</span>
-                    <input type="range" min="0" max="100" step="1" value="80" data-setting="music" aria-label="Music volume" />
-                    <output data-display="music">80</output>
-                  </label>
-                  <label class="slider-row">
-                    <span class="slider-label">Blade &amp; World</span>
-                    <input type="range" min="0" max="100" step="1" value="85" data-setting="sfx" aria-label="Sound effects volume" />
-                    <output data-display="sfx">85</output>
-                  </label>
-                  <label class="slider-row">
-                    <span class="slider-label">Audio Offset</span>
-                    <input type="range" min="-150" max="150" step="5" value="0" data-setting="offset" aria-label="Audio offset in milliseconds" />
-                    <output data-display="offset">0 ms</output>
-                  </label>
-                  <p class="slider-hint">Positive offset moves judgement earlier against a delayed output (e.g. Bluetooth).</p>
-                </div>
-              </div>
-            </div>
-            <div class="title-footer">A fan-made, non-commercial rhythm tribute · Song © Iron Maiden / Parlophone · All sound effects are CC0 recordings</div>
-          </section>
-
-          <!-- ============================ PAUSE ============================ -->
-          <section id="screen-pause" class="screen screen-center hidden" role="dialog" aria-modal="true" aria-labelledby="pause-title">
-            <div class="modal pause-panel">
-              <div class="kicker">The world holds its breath</div>
-              <h2 class="modal-title" id="pause-title">Paused</h2>
-              <div class="pause-section" id="pause-section">I · The Wooden Sword</div>
-              <div class="modal-actions">
-                <button id="btn-resume" class="btn btn-primary" type="button">Resume <kbd>P</kbd></button>
-                <button id="btn-pause-restart" class="btn" type="button">Restart <kbd>R</kbd></button>
-                <button id="btn-pause-title" class="btn" type="button">Return to Title</button>
-              </div>
-              <div class="audio-settings audio-settings--pause">
-                <label class="slider-row">
-                  <span class="slider-label">Music</span>
-                  <input type="range" min="0" max="100" step="1" value="80" data-setting="music" aria-label="Music volume" />
-                  <output data-display="music">80</output>
-                </label>
-                <label class="slider-row">
-                  <span class="slider-label">Blade &amp; World</span>
-                  <input type="range" min="0" max="100" step="1" value="85" data-setting="sfx" aria-label="Sound effects volume" />
-                  <output data-display="sfx">85</output>
-                </label>
-                <label class="slider-row">
-                  <span class="slider-label">Audio Offset</span>
-                  <input type="range" min="-150" max="150" step="5" value="0" data-setting="offset" aria-label="Audio offset in milliseconds" />
-                  <output data-display="offset">0 ms</output>
-                </label>
-              </div>
-              <div class="pause-keys"><kbd>W</kbd>/<kbd>↑</kbd> Jump · <kbd>J</kbd> Slash · <kbd>K</kbd> Hurl · <kbd>L</kbd> Parry · <kbd>S</kbd>/<kbd>↓</kbd> Slide</div>
-            </div>
-          </section>
-
-          <!-- ============================ DEATH ============================ -->
-          <section id="screen-death" class="screen screen-center hidden" role="dialog" aria-modal="true" aria-labelledby="death-title">
-            <div class="modal death-panel">
-              <div class="kicker">The embers dim</div>
-              <h2 class="modal-title death-title" id="death-title">Fallen</h2>
-              <p class="death-line">
-                The blade slips from your hand at <strong id="death-progress">0%</strong>
-                <span class="death-dash">—</span> <em id="death-section">I · The Wooden Sword</em>
-              </p>
-              <div class="death-stats">
-                <div><span>Score</span><b id="death-score">0</b></div>
-                <div><span>Max Combo</span><b id="death-combo">0</b></div>
-              </div>
-              <div class="modal-actions">
-                <button id="btn-retry" class="btn btn-primary" type="button">Rise Again <kbd>R</kbd></button>
-                <button id="btn-death-title" class="btn" type="button">Return to Title</button>
-              </div>
-            </div>
-          </section>
-
-          <!-- ============================ RESULTS ============================ -->
-          <section id="screen-results" class="screen screen-center hidden" role="dialog" aria-modal="true" aria-labelledby="results-title">
-            <div class="modal results-panel">
-              <div class="results-head">
-                <div class="kicker">The storm exhales</div>
-                <h2 class="modal-title" id="results-title">The Blade Flashes True</h2>
-              </div>
-              <div class="results-body">
-                <div class="rank-seal" id="rank-seal">
-                  <div class="rank-ornament" aria-hidden="true"></div>
-                  <div class="rank-letter" id="res-rank">S</div>
-                  <div class="rank-caption">Rank</div>
-                  <div class="rank-title" id="res-rank-title">Flawless Legend</div>
-                </div>
-                <div class="results-right">
-                  <div class="results-grid">
-                    <div class="stat stat-wide">
-                      <span>Score</span>
-                      <b id="res-score">0</b>
-                    </div>
-                    <div class="stat">
-                      <span>Accuracy</span>
-                      <b id="res-acc">0%</b>
-                    </div>
-                    <div class="stat">
-                      <span>Max Combo</span>
-                      <b id="res-combo">0</b>
-                    </div>
-                    <div class="stat">
-                      <span>Remaining Vitality</span>
-                      <b id="res-hp">4 / 4</b>
-                      <div class="hp-mini" id="res-hp-pips" aria-hidden="true"></div>
-                    </div>
-                    <div class="stat">
-                      <span>Ripostes</span>
-                      <b id="res-riposte">0</b>
-                    </div>
-                    <div class="stat">
-                      <span>Ember Rings</span>
-                      <b id="res-rings">0</b>
-                    </div>
-                  </div>
-                  <div class="judge-row">
-                    <div class="judge judge-perfect"><b id="res-perfect">0</b><span>Perfect</span></div>
-                    <div class="judge judge-good"><b id="res-good">0</b><span>Good</span></div>
-                    <div class="judge judge-miss"><b id="res-miss">0</b><span>Miss</span></div>
-                  </div>
-                </div>
-              </div>
-              <div class="modal-actions">
-                <button id="btn-replay" class="btn btn-primary" type="button">Replay <kbd>R</kbd></button>
-                <button id="btn-results-title" class="btn" type="button">Return to Title</button>
-              </div>
-            </div>
-          </section>
+    <section id="screen-title" class="hidden" aria-label="Title menu">
+      <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8a6 6 0 010 8M19 5a10 10 0 010 14"/></symbol>
+        <symbol id="quiet" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6l-6 6"/></symbol>
+        <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></symbol>
+        <symbol id="shrink" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4M4 15h5v5m6 0v-5h5"/></symbol>
+        <symbol id="swords" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M2 1l6 2 16 18-3 3L3 7zm28 0l-6 2-7 8 3 4 9-8zM11 17l-4 4 4 4 4-5z"/><path stroke-width="2.8" d="M17 25l8-8m-18 0 8 8m7-3 7 7M10 22l-7 7"/><path stroke-width="4" d="M29 28l-1 1M4 29l-1-1"/></symbol>
+        <symbol id="sliders" viewBox="0 0 24 24"><path d="M2 6h4m5 0h11M2 12h11m5 0h4M2 18h5m5 0h10"/><circle cx="8" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="9" cy="18" r="2"/></symbol>
+        <symbol id="keys" viewBox="0 0 26 22"><rect x="1.5" y="3.5" width="23" height="15" rx="2"/><path d="M5 7.5h.5m3.5 0h.5m3.5 0h.5m3.5 0h.5m3.5 0h.5M5 11h.5m3.5 0h.5m3.5 0h.5m3.5 0h.5m3.5 0h.5M9 14.5h8"/></symbol>
+        <symbol id="upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></symbol>
+        <symbol id="book" viewBox="0 0 24 24"><path d="M2 5Q7 3 12 6Q17 3 22 5V20Q17 18 12 21Q7 18 2 20Z M12 6V21"/></symbol>
+        <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+        <symbol id="waves" viewBox="0 0 40 36"><path stroke-width="2.5" d="M2 16v4m5-10v16m5-23v30m5-21v12m5-17v22m5-27v32m5-24v16m5-11v6"/></symbol>
+      </svg>
+      <div class="ash" aria-hidden="true"></div>
+      <nav class="utilities" aria-label="Display and audio">
+        <button id="mute" aria-label="Mute" title="Mute"><svg><use href="#sound"/></svg></button>
+        <button id="fullscreen" aria-label="Full screen" title="Full screen"><svg><use href="#expand"/></svg></button>
+      </nav>
+      <div class="title-menu">
+        <h1><img src="./ui/logotype.webp" alt="Flash of the Blade" fetchpriority="high"/></h1>
+        <div class="subtitle">Forged in Ember</div>
+        <button id="btn-start"><svg><use href="#swords"/></svg>Start Run<kbd>Enter</kbd></button>
+        <div class="menu-tools">
+          <button data-open="controls"><svg><use href="#keys"/></svg>Controls</button>
+          <i></i>
+          <button data-open="chapters"><svg><use href="#book"/></svg>Chapters</button>
+          <i></i>
+          <button data-open="settings"><svg><use href="#sliders"/></svg>Settings</button>
+        </div>
+        <div id="title-best" hidden></div>
+      </div>
+      <div class="soundtrack">
+        <svg><use href="#waves"/></svg>
+        <div><strong>Iron Maiden</strong><span>Flash of the Blade <em> · 2015 Remaster</em></span></div>
+        <button data-open="music" id="track-button"><svg><use href="#upload"/></svg><span>Load song</span></button>
+      </div>
+      <div class="stage-meta"><span id="mode">Practice cues</span><i></i>04:05</div>
+      <dialog id="options" aria-labelledby="options-title">
+        <button id="close-dialog" title="Back" aria-label="Close"><svg><use href="#cross"/></svg></button>
+        <h2 id="options-title"></h2>
+        <section id="controls-pane">
+          <div class="controls-grid">
+            <div class="ctrl"><strong>Jump</strong><span>Hold to reach high paths</span><span class="keys"><kbd>W</kbd><kbd>↑</kbd><kbd>Space</kbd></span></div>
+            <div class="ctrl"><strong>Slide</strong><span>Duck under beams</span><span class="keys"><kbd>S</kbd><kbd>↓</kbd></span></div>
+            <div class="ctrl"><strong>Slash</strong><span>Strike twice against shields</span><span class="keys"><kbd>J</kbd><kbd>Z</kbd></span></div>
+            <div class="ctrl"><strong>Throw</strong><span>Throw at distant enemies</span><span class="keys"><kbd>K</kbd><kbd>X</kbd></span></div>
+            <div class="ctrl"><strong>Parry</strong><span>Follow with a slash to counter</span><span class="keys"><kbd>L</kbd><kbd>C</kbd></span></div>
+            <div class="ctrl"><strong>Pause</strong><span></span><span class="keys"><kbd>P</kbd><kbd>Esc</kbd></span></div>
+            <div class="ctrl"><strong>Restart</strong><span></span><span class="keys"><kbd>R</kbd></span></div>
+          </div>
+          <p>Tap jump for the road or hold for a ledge. Clear a route’s marked fight to earn a seal. In the duel, spend Sky with Jump or Steel with Parry when offered instead of Slash.</p>
+          <p>Press as each action crosses the diamond below your feet. Dotted markers are optional. Chain three perfect parries for four seconds of double points and magnetic ring pickups.</p>
+        </section>
+        <section id="chapters-pane">
+          <p>Rehearse from any chapter. Keep playing through misses without changing your best score.</p>
+          <div id="chapters"></div>
+        </section>
+        <section id="settings-pane">
+          <div class="audio-settings">
+            <label class="slider-row"><span class="slider-label">Music</span><input type="range" min="0" max="100" value="80" data-setting="music" aria-label="Music volume"/><output data-display="music">80</output></label>
+            <label class="slider-row"><span class="slider-label">Effects</span><input type="range" min="0" max="100" value="85" data-setting="sfx" aria-label="Sound effects volume"/><output data-display="sfx">85</output></label>
+            <label class="slider-row"><span class="slider-label">Audio offset</span><input type="range" min="-150" max="150" step="5" value="0" data-setting="offset" aria-label="Audio offset in milliseconds"/><output data-display="offset">0 ms</output></label>
+          </div>
+          <p>Increase the offset if you hear the beat after the marker arrives. Decrease it if you hear the beat first.</p>
+          <button class="small-button" id="reset-settings">Restore defaults</button>
+        </section>
+        <section id="music-pane">
+          <strong>Iron Maiden · Flash of the Blade</strong>
+          <p>Choose your copy of the 2015 remaster (4:05). The game checks its timing on this device. Your file stays in this tab.</p>
+          <input type="file" hidden id="song-file" accept="audio/*,.flac,.wav,.mp3,.m4a,.ogg"/>
+          <button class="small-button" id="browse"><svg><use href="#upload"/></svg>Choose audio file</button>
+          <p id="file-status" role="status"></p>
+          <button id="practice" class="link-button">Use practice cues instead</button>
+        </section>
+      </dialog>
+    </section>
+    <main id="arena" hidden>
+      <canvas id="play" width="1280" height="720" aria-label="Rhythm battleground"></canvas>
+      <div id="touch" hidden>
+        <button data-act="jump">Jump</button><button data-act="slide">Slide</button>
+        <button data-act="slash">Slash</button><button data-act="throw">Throw</button>
+        <button data-act="parry">Parry</button><button data-act="pause">II</button>
+      </div>
+    </main>
+    <section id="loading" class="cover">
+      <img src="./ui/logotype.webp" alt="Flash of the Blade"/>
+      <progress id="progress" value="0" max="100"></progress>
+      <p id="load-info">Preparing the stage</p>
+    </section>
+    <section class="cover" id="intermission" hidden>
+      <div id="summary">
+        <p class="eyebrow" id="location"></p>
+        <h2 id="result"></h2>
+        <div id="stats"></div>
+        <div id="pause-settings"></div>
+        <div class="choices">
+          <button id="proceed">Resume</button>
+          <button id="restart">Restart <kbd>R</kbd></button>
+          <button id="leave">Return to title</button>
         </div>
       </div>
-    </div>
-    <script type="module" src="/src/main.ts"></script>
+    </section>
+    <script type="module" src="/remake/app.ts"></script>
   </body>
 </html>
